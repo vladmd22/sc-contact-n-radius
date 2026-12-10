@@ -1,0 +1,4 @@
+key,label,source,input_mode,n_cells,s_min_kb,y_min,dip_T_kb,dip_v0_kb,dip_Rc_nm,dip_loop_density_per_Mb,dip_error,dip_search_index,dip_search_edge,dip_T_boundary,dip_v0_boundary
+lee2023_mnpc_pooled,"Lee et al. 2023, pooled mNPC scHi-C",GSE210585; Lee et al. 2023,188-cell pooled 1-kb histogram; Bonev logarithmic bins,188.0,42.42640687119285,-0.9144830947056592,250.0,8.4,106.4894360957931,4.0,1.1186254644133194e-05,14,False,False,False
+lee2023_mesc_pooled,"Lee et al. 2023, pooled mESC scHi-C",GSE210585; Lee et al. 2023,94-cell pooled 1-kb histogram; Bonev logarithmic bins,94.0,9.486832980505138,-1.0645298554743365,100.0,1.6,46.475800154489,10.0,0.0013371908478111917,2,False,True,False
+bonev2017_mesc_mean,"Bonev et al. 2017, mean mESC bulk Hi-C",Polovnikov loop-density-hic repository; Bonev et al. 2017,Arithmetic mean of four repository ESC log-derivatives,,32.93933818400121,-0.9466555562724056,200.0,5.9,89.2468486838611,5.0,6.800555141258143e-06,17,False,False,False

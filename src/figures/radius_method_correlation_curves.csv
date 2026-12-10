@@ -1,0 +1,385 @@
+source_id,dataset,threshold_nm,spearman_rho,n_pairs,n_loci,n_traces,hic_reference,is_maximum
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",50,0.385290191821,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",60,0.409190795242,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",70,0.421984875717,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",80,0.440819705798,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",90,0.452446903853,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",100,0.449318440673,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",110,0.454009373308,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",120,0.462613049909,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",130,0.468668190643,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",140,0.471806493703,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",150,0.474472559034,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",160,0.47563032668,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",170,0.472519929518,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",180,0.471838066143,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",190,0.472771714594,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",200,0.474314691034,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",210,0.475078205286,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",220,0.477957518546,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),True
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",230,0.475191558474,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",240,0.473249912269,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",250,0.471658753133,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",260,0.471426456004,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",270,0.46841277091,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",280,0.467677970986,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",290,0.466470533021,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",300,0.468779368336,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",310,0.468181554974,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",320,0.466006790038,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",330,0.463310117513,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",340,0.463185691858,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",350,0.461120975049,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",360,0.458285749955,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",370,0.457930171683,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",380,0.454019273146,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",390,0.453218767683,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",400,0.448656559834,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",410,0.44485760252,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",420,0.442174650591,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",430,0.440506766906,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",440,0.439633054712,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",450,0.435036750113,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",460,0.429380938857,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",470,0.425542694083,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",480,0.423659307321,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",490,0.421074791194,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",500,0.419496994595,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",510,0.416663327675,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",520,0.409183327465,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",530,0.404627613942,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",540,0.402006083599,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",550,0.398714557981,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",560,0.397240092826,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",570,0.395651413095,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",580,0.392447304152,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",590,0.389257174339,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",600,0.388512971624,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",610,0.387072098037,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",620,0.385650858035,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",630,0.378778397609,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",640,0.375783654838,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",650,0.372389533767,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",660,0.365322185265,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",670,0.360399172387,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",680,0.355397346282,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",690,0.349979005903,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",700,0.346186672776,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",710,0.339256773993,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",720,0.34199931709,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",730,0.340044315587,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",740,0.341484622793,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",750,0.34002867135,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",760,0.334650449405,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",770,0.335278764533,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",780,0.334911501817,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",790,0.333143166588,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",800,0.329026213277,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",810,0.324115377963,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",820,0.319916359745,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",830,0.316426594985,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",840,0.312815372259,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",850,0.317774344711,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",860,0.317327732388,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",870,0.318488154105,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",880,0.312138447082,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",890,0.30356449948,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",900,0.294020595516,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",910,0.291827932732,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",920,0.288824287536,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",930,0.283362368054,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",940,0.27976337156,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",950,0.274636322102,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",960,0.267125773691,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",970,0.25730174211,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",980,0.264753054655,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",990,0.266185720185,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__129__lee2023_esc_pooled_schic,"Huang et al. 2021, 129 allele (5 kbp)",1000,0.26563666694,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",50,0.395928803684,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",60,0.411046547632,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",70,0.415034220429,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",80,0.431535114922,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",90,0.436499215994,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",100,0.435423895692,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",110,0.444212793988,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",120,0.447597363038,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",130,0.446364753572,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",140,0.446987255853,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",150,0.451921257595,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",160,0.451563864561,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",170,0.454141551627,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",180,0.454184094052,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),True
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",190,0.451557917762,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",200,0.450220002132,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",210,0.450290832838,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",220,0.451568910265,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",230,0.452560834597,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",240,0.45192197875,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",250,0.452884198484,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",260,0.451832398541,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",270,0.447824045753,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",280,0.446913415058,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",290,0.442602273545,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",300,0.441671136138,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",310,0.442208596427,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",320,0.438698421741,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",330,0.439180535326,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",340,0.434611582254,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",350,0.430276320884,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",360,0.429079250992,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",370,0.426869279175,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",380,0.423765417493,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",390,0.422370004944,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",400,0.420174494073,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",410,0.418889850626,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",420,0.416255988599,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",430,0.417356003563,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",440,0.413408468536,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",450,0.410118358544,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",460,0.409992628622,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",470,0.405303980793,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",480,0.40172940422,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",490,0.397900275089,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",500,0.397815740333,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",510,0.393352001667,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",520,0.393716100855,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",530,0.392185421839,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",540,0.396659442323,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",550,0.396819431037,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",560,0.395085468549,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",570,0.397597389772,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",580,0.397536634628,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",590,0.396362788886,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",600,0.391479459805,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",610,0.392559388896,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",620,0.389048588336,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",630,0.383941825704,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",640,0.385467613854,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",650,0.381230898357,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",660,0.373444082992,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",670,0.374726941156,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",680,0.373319780351,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",690,0.37679871816,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",700,0.375110889332,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",710,0.372910598505,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",720,0.370022132285,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",730,0.370002338503,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",740,0.363033551546,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",750,0.359609843894,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",760,0.354298665642,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",770,0.340604165239,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",780,0.338773239383,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",790,0.329858352679,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",800,0.326097395042,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",810,0.315834336913,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",820,0.313230486963,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",830,0.313605030384,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",840,0.312743660427,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",850,0.306697039928,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",860,0.305513961084,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",870,0.302133503687,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",880,0.303756056403,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",890,0.302809582639,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",900,0.297013355525,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",910,0.289901697483,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",920,0.290542434464,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",930,0.282589143296,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",940,0.277555552051,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",950,0.272754899892,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",960,0.274225951181,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",970,0.259941836947,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",980,0.267868344652,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",990,0.274941044208,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,"Huang et al. 2021, CAST allele (5 kbp)",1000,0.266399143849,820,41,1987,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",50,0.432746908516,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",60,0.434265381571,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",70,0.434732912687,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),True
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",80,0.433384153566,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",90,0.431104822917,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",100,0.430234143447,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",110,0.427831920368,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",120,0.424655316828,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",130,0.41917568897,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",140,0.414222025087,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",150,0.408770122774,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",160,0.402063278681,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",170,0.396073556759,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",180,0.389098079858,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",190,0.382351142905,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",200,0.375138898754,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",210,0.367579474644,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",220,0.359767430177,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",230,0.351926147296,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",240,0.3432207811,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",250,0.335126329278,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",260,0.327075300298,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",270,0.319785269313,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",280,0.31357753284,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",290,0.306200506441,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",300,0.299717575932,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",310,0.292817929095,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",320,0.286534018089,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",330,0.281103716467,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",340,0.276054156744,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",350,0.270544206459,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",360,0.265408884971,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",370,0.26091419591,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",380,0.255937931542,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",390,0.25145842102,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",400,0.247799999846,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",410,0.242871740154,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",420,0.239060494656,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",430,0.234131309793,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",440,0.229833139143,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",450,0.226550888735,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",460,0.222261393148,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",470,0.218821759096,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",480,0.21487186467,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",490,0.210814127611,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",500,0.206377634377,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",510,0.202576204564,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",520,0.198137369887,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",530,0.19457756815,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",540,0.190744628903,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",550,0.187832969472,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",560,0.184771926839,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",570,0.182530247014,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",580,0.179391499279,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",590,0.177809586609,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",600,0.174500392177,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",610,0.171394887469,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",620,0.168334326431,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",630,0.165601064106,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",640,0.162726573136,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",650,0.160697387558,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",660,0.157533612913,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",670,0.154999065706,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",680,0.152287750221,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",690,0.14905629234,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",700,0.145365968605,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",710,0.142771842715,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",720,0.139973330054,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",730,0.137156805072,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",740,0.134819832389,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",750,0.132578912743,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",760,0.130418600214,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",770,0.125954785917,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",780,0.124782109374,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",790,0.122134900208,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",800,0.119315241684,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",810,0.117007880813,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",820,0.115505051262,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",830,0.115706193746,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",840,0.112563086531,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",850,0.110335575385,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",860,0.107719422957,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",870,0.105212871343,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",880,0.103379508576,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",890,0.101696451259,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",900,0.100527527808,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",910,0.100069569699,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",920,0.097720486078,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",930,0.0960173804935,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",940,0.0930779850625,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",950,0.0927490740643,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",960,0.0906172930407,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",970,0.0901854217892,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",980,0.0873401944371,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",990,0.0886499894617,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,"Murphy et al. 2024, HoxA chr6 (5 kbp)",1000,0.0869282809046,1326,52,26134,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",50,0.337537124173,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",60,0.353395162065,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",70,0.353545167439,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",80,0.359888248396,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",90,0.367215884201,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",100,0.375136337284,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",110,0.377452370737,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",120,0.377891762251,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),True
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",130,0.375965941579,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",140,0.376138699804,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",150,0.376074973986,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",160,0.37606301379,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",170,0.374153614567,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",180,0.373284783561,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",190,0.372746976239,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",200,0.373207600823,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",210,0.37022627899,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",220,0.368111840593,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",230,0.365641900661,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",240,0.364470326698,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",250,0.361314716265,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",260,0.357632090574,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",270,0.353670612127,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",280,0.355127251901,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",290,0.352189773444,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",300,0.350747219687,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",310,0.350924429916,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",320,0.349945331411,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",330,0.346019003266,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",340,0.342388728032,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",350,0.338681703777,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",360,0.3394466557,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",370,0.337439135891,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",380,0.335292804952,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",390,0.334627564268,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",400,0.33294932573,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",410,0.329480876422,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",420,0.328637192903,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",430,0.325827392174,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",440,0.3196434539,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",450,0.318340894143,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",460,0.318806548187,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",470,0.317063865598,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",480,0.31453351369,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",490,0.313002431129,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",500,0.311222411653,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",510,0.308291571937,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",520,0.307497676786,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",530,0.306463867471,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",540,0.304639030371,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",550,0.302856205548,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",560,0.303265165773,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",570,0.301587666196,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",580,0.299824004934,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",590,0.298402156573,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",600,0.295943666371,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",610,0.29383448853,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",620,0.292356012807,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",630,0.289014181928,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",640,0.290833282618,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",650,0.292316585939,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",660,0.291551321641,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",670,0.289249283021,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",680,0.289073030981,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",690,0.286811277255,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",700,0.288956015751,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",710,0.287759334708,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",720,0.290810895177,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",730,0.288441677501,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",740,0.288268586595,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",750,0.288310154367,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",760,0.284065572378,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",770,0.281995313518,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",780,0.282869753601,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",790,0.28081043312,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",800,0.276222726717,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",810,0.27374440802,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",820,0.27686942905,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",830,0.269942479869,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",840,0.267458690252,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",850,0.26437336068,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",860,0.259005736659,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",870,0.260136689095,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",880,0.260951300061,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",890,0.261189011441,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",900,0.265514896578,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",910,0.264549280727,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",920,0.26123085629,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",930,0.263491002584,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",940,0.260325456595,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",950,0.259975024004,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",960,0.262765538618,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",970,0.258633055125,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",980,0.252361059277,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",990,0.249014827496,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False
+Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,"Jensen et al. 2025, chr5 (5 kbp)",1000,0.248647717493,780,40,2558,Lee et al. 2023 pooled mESC scHi-C (94 cells),False

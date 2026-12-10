@@ -1,0 +1,11 @@
+method,dataset,radius_nm,sd_nm,q,q_sd,spearman_rho,source_id,uncertainty,boundary_note
+Pairs–triples,"Huang et al. 2021, 129 allele (5 kbp)",94.9108193294,2.69304116556,0.291568272821,0.040256468153,,"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|MC1",±1 whole-cell bootstrap SD,
+Pairs–triples,"Huang et al. 2021, CAST allele (5 kbp)",96.255177164,2.77492224602,0.271041743818,0.0409037693422,,"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|MC1",±1 whole-cell bootstrap SD,
+Pairs–triples,"Murphy et al. 2024, HoxA chr6 (5 kbp)",71.2559454516,6.30929252568,0.279567916214,0.0419129112063,,Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|MC1,±1 whole-cell bootstrap SD,
+Pairs–triples,"Jensen et al. 2025, chr5 (5 kbp)",77.1878471038,7.34188464179,0.31920166728,0.0685621785245,,Jensen|CARGO-VPR activated|Jensen|Lee_2023_ESC|all|MC1,±1 whole-cell bootstrap SD,
+Dip,"Bonev et al. 2017, mESC bulk Hi-C",89.2468486839,,,,,bonev2017_mesc_mean,SD unavailable for pooled fit,
+Dip,"Lee et al. 2023, mNPC, pooled scHi-C (188 cells)",106.489436096,,,,,lee2023_mnpc_pooled,SD unavailable for pooled fit,
+Correlation,"Huang et al. 2021, 129 allele (5 kbp)",220,,,,0.477957518546,Huang5kb_Sox2__129__lee2023_esc_pooled_schic,SD unavailable; descriptive optimum,
+Correlation,"Huang et al. 2021, CAST allele (5 kbp)",180,,,,0.454184094052,Huang5kb_Sox2__CAST__lee2023_esc_pooled_schic,SD unavailable; descriptive optimum,
+Correlation,"Murphy et al. 2024, HoxA chr6 (5 kbp)",70,,,,0.434732912687,Murphy_HoxA_chr6__pooled_FISH__lee2023_esc_pooled_schic,SD unavailable; descriptive optimum,
+Correlation,"Jensen et al. 2025, chr5 (5 kbp)",120,,,,0.377891762251,Jensen_chr5__CARGO_VPR__lee2023_esc_pooled_schic,SD unavailable; descriptive optimum,
