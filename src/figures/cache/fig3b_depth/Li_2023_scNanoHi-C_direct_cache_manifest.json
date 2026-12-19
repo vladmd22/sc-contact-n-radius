@@ -1,0 +1,17 @@
+{
+  "dataset": "Li_2023_scNanoHi-C_direct",
+  "n_cells": 288,
+  "n_bins": 52,
+  "region": "chr6:52,090,000-52,350,001 (mm10; 52 measured 5-kb loci)",
+  "depth_definition": "unique off-diagonal valid read pairs after within-region mapping",
+  "native_offdiagonal_depth_min_median_max": [
+    0,
+    4.0,
+    21
+  ],
+  "n_cells_at_target_depth": 27,
+  "target_depth": 12,
+  "native_graph_count_regression": "exact for every cell: edges, connected triples, closed triples",
+  "mapping_source": "native mm10",
+  "canonical_regional_depth_note": "Canonical regional_depth also includes same-bin pairs; it is metadata, not the downsampling denominator."
+}

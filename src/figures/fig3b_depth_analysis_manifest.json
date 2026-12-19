@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "n_bootstrap": 10000,
+  "seed_base": 20261218,
+  "target_depth_unique_offdiagonal_valid_pairs_per_cell": 12,
+  "eligibility": "all cells with native off-diagonal depth >= target; no top-cell selection",
+  "downsampling": "multivariate hypergeometric sampling without replacement within each cell",
+  "fish_reference": {
+    "accessions": {
+      "4DNFI7XAFWPA": 13797,
+      "4DNFIKV75N54": 12331
+    },
+    "n_traces_total": 26128,
+    "sha256": "4f2c27fe672fad454ede564c1330da0b41a4728952ea529ef00bb735e90274cd"
+  },
+  "fish_bootstrap": "independent accession-stratified whole-trace resampling; shared across protocols",
+  "hic_bootstrap": "independent whole-cell resampling within each protocol",
+  "radii_nm": [
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0,
+    400.0,
+    500.0,
+    600.0,
+    750.0,
+    1000.0
+  ],
+  "min_count": 1,
+  "min_separation_bins": 1,
+  "native_point_regressions": {
+    "Nagano_2017_scHi-C_G1": {
+      "r_c_nm": 93.70738587887863,
+      "p_c": 0.06626438602396997,
+      "expected_r_c_nm": 93.707386,
+      "expected_p_c": 0.066264,
+      "n_cells": 404
+    },
+    "Li_2023_scNanoHi-C_direct": {
+      "r_c_nm": 68.55169281698235,
+      "p_c": 0.14378027340662766,
+      "expected_r_c_nm": 68.551693,
+      "expected_p_c": 0.14378,
+      "n_cells": 288
+    },
+    "Lee_2023_scHi-C": {
+      "r_c_nm": 71.25594545155181,
+      "p_c": 0.27956791621421373,
+      "expected_r_c_nm": 71.255945,
+      "expected_p_c": 0.279568,
+      "n_cells": 94
+    }
+  },
+  "interval_condition": "2.5/97.5 percentiles conditional on a unique valid intersection",
+  "acceptance_rate": "unconditional fraction of all bootstrap replicates with a unique valid intersection",
+  "runtime_seconds": 20.349524974822998,
+  "outputs": {
+    "estimates": "src/figures/fig3b_depth_matched_estimates.csv",
+    "replicates": "results/source_data/fig3b_depth_bootstrap_replicates.csv.gz"
+  }
+}

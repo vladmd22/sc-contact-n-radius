@@ -21,7 +21,32 @@ SEED = 20261208
 COUNT_COLUMNS = ["n_pairs", "n_possible_pairs", "n_closed_triples", "n_connected_triples"]
 
 
+def _validate_min_counts(min_counts) -> tuple[int, ...]:
+    """Return an ordered collection of unique integer thresholds, all >= 1."""
+    if isinstance(min_counts, (str, bytes)):
+        raise ValueError("min_counts must be a nonempty ordered collection of integers")
+    try:
+        values = tuple(min_counts)
+    except TypeError as exc:
+        raise ValueError("min_counts must be a nonempty ordered collection of integers") from exc
+    if not values:
+        raise ValueError("min_counts must not be empty")
+    if any(isinstance(value, (bool, np.bool_)) or not isinstance(value, (int, np.integer)) or value < 1
+           for value in values):
+        raise ValueError("every min_count must be an integer >= 1")
+    values = tuple(int(value) for value in values)
+    if len(set(values)) != len(values):
+        raise ValueError("min_counts must contain unique values")
+    return values
+
+
+def _validate_min_count(min_count: int) -> int:
+    return _validate_min_counts((min_count,))[0]
+
+
 def load_fish(path: str | Path, min_detected: int = 3) -> dict:
+    if isinstance(min_detected, (bool, np.bool_)) or not isinstance(min_detected, (int, np.integer)) or min_detected < 1:
+        raise ValueError("min_detected must be an integer >= 1")
     with Path(path).open("rb") as handle:
         data = pickle.load(handle)
     xyz = np.asarray(data["coordinates_nm"], dtype=float)
@@ -157,8 +182,10 @@ def nagano_bin_map(bins: pd.DataFrame, mapping: pd.DataFrame, targets: pd.DataFr
 
 
 def hic_region_metrics(root: Path, dataset: str, targets: pd.DataFrame, mapping: pd.DataFrame,
-                       groups: list[str] | None = None, qc_only: bool = False) -> pd.DataFrame:
+                       groups: list[str] | None = None, qc_only: bool = False,
+                       min_counts=(1, 2)) -> pd.DataFrame:
     """Extract matched regional raw-count graphs from uniform per-cell NPZ files."""
+    min_counts = _validate_min_counts(min_counts)
     directory = root / "data" / "processed" / "schic" / dataset
     cells = pd.read_csv(directory / "cells.csv")
     if qc_only:
@@ -188,7 +215,7 @@ def hic_region_metrics(root: Path, dataset: str, targets: pd.DataFrame, mapping:
         keys = lo.astype(np.int64) * n + hi
         unique, inverse = np.unique(keys, return_inverse=True)
         totals = np.bincount(inverse, weights=count).astype(np.int64)
-        for min_count in (1, 2):
+        for min_count in min_counts:
             selected = unique[totals >= min_count]
             adjacency = np.zeros((n, n), dtype=np.int64)
             adjacency[selected // n, selected % n] = 1
@@ -261,6 +288,7 @@ def sparse_counts(i: np.ndarray, j: np.ndarray, n: int) -> dict[str, float | int
 
 
 def hic_minsep(pixels: dict, min_separations: list[int], min_count: int = 1) -> list[dict]:
+    min_count = _validate_min_count(min_count)
     rows = []
     for separation in min_separations:
         keep = (pixels["sep"] >= separation) & (pixels["count"] >= min_count)
@@ -270,6 +298,7 @@ def hic_minsep(pixels: dict, min_separations: list[int], min_count: int = 1) -> 
 
 def hic_downsample(pixels: dict, fractions: list[float], repeats: int, rng: np.random.Generator,
                    min_sep: int = 1, min_count: int = 1) -> list[dict]:
+    min_count = _validate_min_count(min_count)
     keep = (pixels["sep"] >= min_sep) & (pixels["count"] > 0)
     i, j, count = pixels["i"][keep], pixels["j"][keep], pixels["count"][keep]
     total = int(count.sum())

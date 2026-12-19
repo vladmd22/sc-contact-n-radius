@@ -292,7 +292,7 @@ def draw_radius_forest_top(fig, grid, table):
         y = entry["y"]
         if entry["kind"] == "header":
             label = ax.text(-0.94, y, entry["label"], transform=ax.get_yaxis_transform(),
-                            fontsize=8.2, fontweight="bold", ha="left", va="center",
+                            fontsize=11.2, fontweight="bold", ha="left", va="center",
                             clip_on=False)
             method_headers.append((label, entry["label"], y))
             ax.axhline(y - 0.58, color="#E2E2E2", lw=0.55, zorder=0)
@@ -306,13 +306,13 @@ def draw_radius_forest_top(fig, grid, table):
                     markerfacecolor="white", markeredgecolor=color,
                     markeredgewidth=1.05, zorder=4)
         ax.text(-0.92, y, entry["label"], transform=ax.get_yaxis_transform(),
-                fontsize=7.25, ha="left", va="center", clip_on=False)
+                fontsize=10.25, ha="left", va="center", clip_on=False)
         value = (f"{row.radius_nm:.1f} [{row.ci_low_nm:.1f}, {row.ci_high_nm:.1f}]"
                  if has_ci else f"{row.radius_nm:.1f}; CI unavailable")
-        ax.text(1.06, y, value, transform=ax.get_yaxis_transform(), fontsize=7.1,
+        ax.text(1.06, y, value, transform=ax.get_yaxis_transform(), fontsize=10.1,
                 ha="left", va="center", clip_on=False)
     ax.text(1.06, method_headers[0][2], "$r$ [95% CI] (nm)",
-            transform=ax.get_yaxis_transform(), fontsize=8, fontweight="bold",
+            transform=ax.get_yaxis_transform(), fontsize=11, fontweight="bold",
             ha="left", va="center", clip_on=False)
     ax.axhline(-0.6, color=base.BLACK, lw=0.8)
     ax.set_yticks([])

@@ -36,7 +36,7 @@ from colleague_data import (  # noqa: E402
     load_orca_coordinates,
     spatial_counts,
 )
-import main_sensitivity_analysis as main_sensitivity  # noqa: E402
+import supplementary_sensitivity_analysis as sensitivity_analysis  # noqa: E402
 import transitivity_workflow as workflow  # noqa: E402
 
 NOISE_LEVELS = [0, 25, 50, 100, 200, 250]
@@ -48,16 +48,16 @@ PROCESSED_SOURCE_DIR = ROOT / "data" / "processed" / "supplementary_figures" / "
 REPLICATES_PATH = PROCESSED_SOURCE_DIR / f"{STEM}_replicates.csv.gz"
 SUMMARY_PATH = PROCESSED_SOURCE_DIR / f"{STEM}_summary.csv"
 MANIFEST_PATH = PROCESSED_SOURCE_DIR / f"{STEM}_manifest.json"
-MAIN_SENSITIVITY_MANIFEST = ROOT / "src" / "figures" / "main_sensitivity_rc_q_manifest.json"
+SENSITIVITY_MANIFEST = ROOT / "src" / "figures" / "figS_sensitivity_manifest.json"
 DROSOPHILA_BASELINE = ROOT / "data" / "processed" / "drosophila_graph_metrics.csv.gz"
 TAKEI_BASELINE = ROOT / "data" / "processed" / "takei_fish_per_trace.csv.gz"
-FIGURE5_REPLICATES = ROOT / "data" / "processed" / "sensitivity_replicates.csv.gz"
+SENSITIVITY_REPLICATES = SOURCE_DIR / "figS_sensitivity_replicates.csv.gz"
 
 BINTU28_PATH = (
     ROOT / "data" / "processed" / "fish" / "human_bintu"
     / "human_bintu_2018_hct116_chr21_28_30mb_untreated.pkl"
 )
-BINTU34_PATH = main_sensitivity.FISH_PKL
+BINTU34_PATH = sensitivity_analysis.FISH_PKL
 DROSOPHILA_PATHS = [
     ROOT / "data" / "raw" / "fish" / f"ORCA_WT_10kb_rpt{replicate}.txt"
     for replicate in (1, 2)
@@ -98,9 +98,9 @@ PANELS = [
     {
         "panel": "d",
         "kind": "bintu34",
-        # Preserve the original panel-b bootstrap role; noise uses Figure 5.
+        # Preserve the original panel-b bootstrap role; noise uses figS_sensitivity.
         "seed_role": "b",
-        "figure5_regression": True,
+        "sensitivity_regression": True,
         "dataset": "Bintu2018_HCT116_chr21_34_37Mb_untreated",
         "title": "(d) Bintu et al. (2018): HCT116\nchr21:34.6–37.1 Mb, untreated, 30 kb",
         "short_label": "HCT116 34.6–37.1 Mb",
@@ -162,13 +162,13 @@ def largest_remainder_allocation(sizes: np.ndarray, total: int) -> np.ndarray:
     return allocation
 
 
-def figure5_cohort_indices(payload: dict) -> np.ndarray:
+def sensitivity_cohort_indices(payload: dict) -> np.ndarray:
     ids = np.asarray(payload["trace_ids"], dtype=str)
-    manifest = json.loads(MAIN_SENSITIVITY_MANIFEST.read_text(encoding="utf-8"))
+    manifest = json.loads(SENSITIVITY_MANIFEST.read_text(encoding="utf-8"))
     desired = np.asarray(manifest["fish_design"]["noise_cell_ids"], dtype=str)
     indices = np.flatnonzero(np.isin(ids, desired))
     if len(indices) != 60 or set(ids[indices]) != set(desired):
-        raise AssertionError("The HCT116 34.6–37.1 Mb noise cohort does not match Figure 5")
+        raise AssertionError("The HCT116 34.6–37.1 Mb noise cohort does not match figS_sensitivity")
     return indices
 
 
@@ -176,9 +176,9 @@ def prepare_bintu(config: dict, cohort_size: int) -> dict:
     path = BINTU28_PATH if config["kind"] == "bintu28" else BINTU34_PATH
     payload = load_payload(path)
     ids_all = np.asarray(payload["trace_ids"], dtype=str)
-    if config.get("figure5_regression"):
-        indices = figure5_cohort_indices(payload)
-        selection = "Exact Figure 5 60-cell noise cohort; no new cohort sampling"
+    if config.get("sensitivity_regression"):
+        indices = sensitivity_cohort_indices(payload)
+        selection = "Exact figS_sensitivity 60-cell noise cohort; no new cohort sampling"
     else:
         if cohort_size <= 0:
             raise ValueError("cohort_size must be positive")
@@ -192,8 +192,8 @@ def prepare_bintu(config: dict, cohort_size: int) -> dict:
     ids = ids_all[indices]
     coords = np.asarray(payload["coordinates_nm"], dtype=float)[indices]
     inputs = [path]
-    if config.get("figure5_regression"):
-        inputs.extend([MAIN_SENSITIVITY_MANIFEST, FIGURE5_REPLICATES])
+    if config.get("sensitivity_regression"):
+        inputs.extend([SENSITIVITY_MANIFEST, SENSITIVITY_REPLICATES])
     n_cells = len(ids)
     return {
         "coords": coords,
@@ -366,7 +366,7 @@ def noisy_coordinates(
     noise_nm: float,
     seed: int,
 ) -> tuple[np.ndarray, float, float]:
-    """Match Figure 5's sequential per-trace random-number consumption exactly."""
+    """Match figS_sensitivity's sequential per-trace random-number consumption exactly."""
     rng = np.random.default_rng(seed)
     noisy = coords.copy()
     displacement_sum = 0.0
@@ -424,10 +424,10 @@ def bootstrap_baseline(
 
 
 def noise_seed(config: dict, noise: int, replicate: int) -> int:
-    if config.get("figure5_regression"):
+    if config.get("sensitivity_regression"):
         if noise == 0:
-            return main_sensitivity.stable_seed("noise|0")
-        return main_sensitivity.stable_seed(f"noise|{noise}|{replicate}")
+            return sensitivity_analysis.stable_seed("noise|0")
+        return sensitivity_analysis.stable_seed(f"noise|{noise}|{replicate}")
     role = config["seed_role"]
     if noise == 0:
         return stable_seed(f"noise|{role}|0")
@@ -588,10 +588,10 @@ def run_panel(
     n_roi_traces = data.get("n_roi_traces")
     rows = []
     regression_rows = []
-    figure5_manifest = None
-    if config.get("figure5_regression"):
-        figure5_manifest = json.loads(MAIN_SENSITIVITY_MANIFEST.read_text(encoding="utf-8"))
-        hic = np.asarray(figure5_manifest["fish_design"]["hic_counts"], dtype=np.int64)
+    sensitivity_manifest = None
+    if config.get("sensitivity_regression"):
+        sensitivity_manifest = json.loads(SENSITIVITY_MANIFEST.read_text(encoding="utf-8"))
+        hic = np.asarray(sensitivity_manifest["fish_design"]["hic_counts"], dtype=np.int64)
     for noise in NOISE_LEVELS:
         repetitions = 1 if noise == 0 else n_replicates
         for replicate in range(repetitions):
@@ -637,13 +637,13 @@ def run_panel(
                         "realized_rms_displacement_nm": realized_rms,
                     }
                 )
-            if config.get("figure5_regression"):
+            if config.get("sensitivity_regression"):
                 regression_rows.append(
                     {
                         "x": float(noise),
                         "replicate": replicate,
                         "seed": seed,
-                        **main_sensitivity.recover(fish, hic),
+                        **sensitivity_analysis.recover(fish, hic),
                         "realized_noise_nm": realized,
                         "realized_rms_displacement_nm": realized_rms if noise else np.nan,
                     }
@@ -711,11 +711,11 @@ def run_panel(
 
 
 def validate_bintu_regression(regression: pd.DataFrame, n_replicates: int) -> dict:
-    """Require exact agreement with all saved Figure 5 Bintu noise results."""
+    """Require exact agreement with all saved figS_sensitivity Bintu noise results."""
     if n_replicates != 100:
         print("Skipping 100-replicate Bintu regression during quick run", flush=True)
         return {"status": "skipped", "reason": "quick run", "n_replicates": n_replicates}
-    saved = pd.read_csv(FIGURE5_REPLICATES)
+    saved = pd.read_csv(SENSITIVITY_REPLICATES)
     saved = saved[saved.row_id.eq("fish_noise")].copy()
     merged = regression.merge(
         saved,
@@ -738,10 +738,10 @@ def validate_bintu_regression(regression: pd.DataFrame, n_replicates: int) -> di
             equal_nan=True,
         ):
             raise AssertionError(f"Bintu noise regression failed for {column}")
-    print("Validated all 501 Bintu noise replicates against Figure 5", flush=True)
+    print("Validated all 501 Bintu noise replicates against figS_sensitivity", flush=True)
     return {
         "status": "exact",
-        "reference": relative_path(FIGURE5_REPLICATES),
+        "reference": relative_path(SENSITIVITY_REPLICATES),
         "n_results": len(merged),
         "columns": ["status", "rc_nm", "q", "realized_noise_nm", "realized_rms_displacement_nm"],
     }
@@ -817,7 +817,7 @@ def run_analysis(n_replicates: int = 100, n_bootstrap: int = 1000, cohort_size: 
         "panel_order": [config["panel"] for config in PANELS],
         "expected_summary_rows": EXPECTED_SUMMARY_ROWS,
         "n_replicate_rows": len(replicates),
-        "figure5_regression_validation": regression_validation,
+        "sensitivity_regression_validation": regression_validation,
         "runtime_seconds": time.time() - started,
         "reference_design": "Four-cohort localization-noise pooled transitivity analysis",
     }

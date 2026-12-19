@@ -1,8 +1,0 @@
-row_id,region,reference_description,status,rc_nm,q,n_intersections,n_valid_intersections
-fish_cells,chr21:34.6-37.1Mb,"all 11,571 held-out native-sparsity HCT116 cells",unique_valid,294.4410125074815,0.2042409034481546,1,1
-nagano_cells,chr3,"all 1,992 QC-passing Nagano cells",unique_valid,198.06646995520066,0.1488601217639075,1,1
-nagano_cells,chr6,"all 1,992 QC-passing Nagano cells",unique_valid,211.93159538613773,0.18327596849528216,1,1
-lee_contacts,chr3,"all 18,392 regional valid-pair contacts in 94 ESC cells",unique_valid,183.89380115549721,0.28277064337755053,1,1
-lee_contacts,chr6,"all 12,607 regional valid-pair contacts in 94 ESC cells",unique_valid,193.75834934751308,0.27052633259611175,1,1
-fish_noise,chr21:34.6-37.1Mb,0 nm localization noise,unique_valid,293.5669707601213,0.20469667589887403,1,1
-fish_sparsity,chr21:34.6-37.1Mb,0% artificial missing loci,unique_valid,295.29667187308297,0.20774712059665368,1,1

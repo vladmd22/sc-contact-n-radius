@@ -1,0 +1,17 @@
+{
+  "dataset": "Nagano_2017_scHi-C_G1",
+  "n_cells": 404,
+  "n_bins": 52,
+  "region": "chr6:52,090,000-52,350,001 (mm10; 52 measured 5-kb loci)",
+  "depth_definition": "unique off-diagonal valid read pairs after within-region mapping",
+  "native_offdiagonal_depth_min_median_max": [
+    0,
+    6.0,
+    33
+  ],
+  "n_cells_at_target_depth": 49,
+  "target_depth": 12,
+  "native_graph_count_regression": "exact for every cell: edges, connected triples, closed triples",
+  "mapping_source": "data/processed/supplementary_figures/cache/takei_nagano_fend_maps.npz",
+  "canonical_regional_depth_note": "Canonical regional_depth also includes same-bin pairs; it is metadata, not the downsampling denominator."
+}

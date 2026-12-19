@@ -1,0 +1,333 @@
+comparison_id,cell_cycle,radius_nm,q2,q3
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,100.0,0.6211034369072135,0.37260666627989436
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,150.0,0.34854189765129684,0.3286438326830058
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,200.0,0.25339388016026587,0.30297315050988094
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,250.0,0.20894151316941476,0.2869310208465534
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,300.0,0.18505667578801296,0.2764926354198371
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,350.0,0.1708605569807933,0.26982933214709615
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,400.0,0.1619068467079575,0.26551831694925715
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,500.0,0.15153131491404853,0.2607889144952436
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,600.0,0.14551670828707416,0.2584834702080395
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,700.0,0.14144399062880567,0.2570282568530294
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,800.0,0.13849889640894233,0.2559126527994487
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,900.0,0.13625991392091455,0.25497863723051967
+Drosophila_130kb|2kb_rpt1|Drosophila_130kb|scHi-C|all|all|MC1,all,1000.0,0.1346161451322487,0.2540598816140436
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,50.0,2.697174009067254,0.1228266664806157
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,100.0,0.412503184702479,0.11993647327863287
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,150.0,0.14921877811653944,0.12416557506534864
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,200.0,0.07765629105949025,0.12075691855344976
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,250.0,0.049202584854877274,0.11465125957529584
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,300.0,0.03532387929924156,0.10822657044222168
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,400.0,0.02285289590462655,0.09734268511275372
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,500.0,0.017759848356896216,0.09000833209681669
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,600.0,0.015294857843006767,0.08536405264210022
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,750.0,0.013563858190248489,0.08154550135946043
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,1000.0,0.012546301861714472,0.07904320401640402
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,50.0,2.7191950878875755,0.10937267258285856
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,100.0,0.4181122190143387,0.11838595284347123
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,150.0,0.150246511945439,0.12516489148200574
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,200.0,0.0778420700798518,0.12122848070862763
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,250.0,0.04926201471543051,0.11447073455792152
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,300.0,0.03537156166552996,0.10767471700595677
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,400.0,0.022961109148312616,0.09688471737320446
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,500.0,0.017886878429961863,0.08978279591460211
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,600.0,0.01541909898987803,0.08533354947021146
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,750.0,0.013662404673039185,0.08164944833731727
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|G1|all|MC1,G1,1000.0,0.012601991711298775,0.07915812044703266
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,50.0,3.649268342719379,0.1710119338234349
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,100.0,0.5581155713888334,0.16698790921415
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,150.0,0.2018925591338725,0.1728761002365494
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,200.0,0.1050687288338516,0.16813021761559863
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,250.0,0.06657094970040935,0.15962929042251792
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,300.0,0.04779310271988771,0.15068417659387864
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,400.0,0.03091989960004672,0.13553051061045335
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,500.0,0.024029021547160426,0.12531886904646872
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,600.0,0.020693896776863854,0.11885262491948302
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,750.0,0.018351859439697922,0.11353604458754635
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,1000.0,0.016975108779870414,0.11005208853876068
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,50.0,3.67906279629982,0.15227989802022235
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,100.0,0.5657045779856215,0.16482911499097863
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,150.0,0.20328307992116196,0.17426745146190406
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,200.0,0.10532008729106188,0.16878677500973452
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,250.0,0.06665135812344772,0.15937794490277638
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,300.0,0.04785761681842834,0.14991582940977863
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,400.0,0.031066311794113174,0.13489288076171504
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,500.0,0.02420089285492678,0.1250048543477652
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,600.0,0.020861994675856,0.1188101552623482
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,750.0,0.01848519253527331,0.11368077027462836
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|early-S|all|MC1,early-S,1000.0,0.017050456979287875,0.11021208702763112
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,50.0,5.507431646590222,0.16837487484078473
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,100.0,0.8423012701858775,0.16441290198429315
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,150.0,0.30469380844610605,0.17021029520866748
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,200.0,0.15856845479753157,0.16553759562305448
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,250.0,0.10046807214248035,0.15716775545948197
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,300.0,0.07212877258900104,0.14836057816103246
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,400.0,0.0466639385142592,0.13344058657744717
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,500.0,0.036264308698881066,0.12338641180839224
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,600.0,0.031230978732367628,0.11701987924409014
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,750.0,0.027696404308993845,0.11178528228961641
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,1000.0,0.02561862886435561,0.10835504996284359
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,50.0,5.552397075583451,0.1499316930501184
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,100.0,0.8537545071561647,0.16228739706187775
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,150.0,0.30679236560056644,0.17158019135094807
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,200.0,0.15894780194108704,0.1661840286911558
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,250.0,0.10058942356202653,0.15692028576843708
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,300.0,0.07222613648624986,0.1476040791374574
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,400.0,0.046884902026755354,0.1328127891859101
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,500.0,0.03652369479785671,0.1230772393172668
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,600.0,0.031484670048458896,0.11697806448271805
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,750.0,0.027897629004233038,0.11192777626008892
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,1000.0,0.025732343455614228,0.10851258122359227
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,50.0,3.9167540087735175,0.09132793770265368
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,100.0,0.599024570488878,0.08917893055084779
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,150.0,0.21669096817908293,0.09232348503223407
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,200.0,0.1127701024447167,0.08978897376942475
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,250.0,0.07145049626924327,0.08524910259349822
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,300.0,0.05129626245307866,0.0804720161047355
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,400.0,0.03318627991580132,0.07237928811810282
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,500.0,0.025790311271440294,0.06692581979138178
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,600.0,0.02221072706797097,0.06347255938085847
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,750.0,0.019697022054377424,0.06063327029447467
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,1000.0,0.01821935772291786,0.058772683644944146
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,50.0,3.948732349235444,0.08132420193620135
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,100.0,0.6071698394082987,0.08802603893727068
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,150.0,0.21818341196682595,0.0930665281356639
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,200.0,0.11303988508399058,0.0901396044619691
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,250.0,0.07153679850401945,0.085114872967205
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,300.0,0.051365505334212795,0.08006168471911451
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,400.0,0.03334342389486419,0.07203876557209705
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,500.0,0.025974780477447043,0.06675812205123154
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,600.0,0.022391146280237854,0.06344987870522173
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,750.0,0.019840128257471258,0.06071056021359486
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|post-M|all|MC1,post-M,1000.0,0.018300228827590394,0.05885812991584104
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,50.0,5.828590912978383,0.1290681326841514
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,100.0,0.8914190578171037,0.12603107362877744
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,150.0,0.32246166218863054,0.13047507822633572
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,200.0,0.16781518392336806,0.12689321002492285
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,250.0,0.10632674718653444,0.12047729053694327
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,300.0,0.07633487539274694,0.11372612930101648
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,400.0,0.049385090082123,0.10228917675582501
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,500.0,0.038379018335816306,0.09458212685096773
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,600.0,0.03305217577336609,0.08970184723368914
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,750.0,0.029311486884730106,0.08568925536149362
+Takei|rep1|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,1000.0,0.02711254845880776,0.08305980318516369
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,50.0,5.876178446995327,0.1149304708938957
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,100.0,0.9035401765550066,0.12440176312977017
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,150.0,0.32468259418484097,0.1315251751438394
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,200.0,0.16821665224030316,0.12738873472291606
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,250.0,0.10645517506846407,0.12028759209797313
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,300.0,0.07643791694880657,0.11314623330143493
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,400.0,0.049618938816647425,0.10180793727691648
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,500.0,0.03865353022383553,0.09434512999413501
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,600.0,0.03332066079407199,0.08966979403588257
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,750.0,0.029524445756559988,0.08579848442969651
+Takei|rep2|Takei25kb_20ROIs|Nagano_scHi-C|pre-M|all|MC1,pre-M,1000.0,0.027232894179974064,0.08318055912148399
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,50.0,3.075063354093409,0.6189958601959299
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,100.0,0.47029721570099425,0.6044304756710953
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,150.0,0.17012517352836629,0.6257434085490499
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,200.0,0.08853637698163642,0.6085651822717105
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,250.0,0.05609614548607783,0.577795173286391
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,300.0,0.04027295472681828,0.5454173835899956
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,400.0,0.02605471597122904,0.49056707986664955
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,500.0,0.020248103634749885,0.4536049584954159
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,600.0,0.017437753997697494,0.4301997010017901
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,750.0,0.015464231495904512,0.4109557737372419
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,1000.0,0.01430410976624166,0.39834522473585193
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,50.0,3.100169710698629,0.5511932667979622
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,100.0,0.47669210746780954,0.5966164906626711
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,150.0,0.17129689868380182,0.6307795521053369
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,200.0,0.08874818469428407,0.6109416615025153
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,250.0,0.05616390180647532,0.576885401478539
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,300.0,0.04032731766251209,0.5426362693395588
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,400.0,0.026178090502856566,0.48825911089698765
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,500.0,0.020392931340058776,0.4524683489372851
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,600.0,0.01757940203246647,0.43004597756645646
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,750.0,0.0155765848987201,0.41147962373510394
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|all|MC1,all,1000.0,0.01436760207896452,0.39892435626213857
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,50.0,2.4130277137142446,0.1749501561220214
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,100.0,0.3690461250687692,0.17083346252121037
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,150.0,0.13349863441932938,0.1768572522978271
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,200.0,0.06947522919947327,0.17200207706584952
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,250.0,0.04401911053645896,0.16330538259336355
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,300.0,0.03160252153491718,0.1541542723412249
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,400.0,0.020445351679612596,0.13865163360515606
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,500.0,0.015888854828233056,0.12820482883581302
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,600.0,0.013683550163401687,0.12158967400862268
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,750.0,0.012134910690941416,0.11615065850653539
+Takei|rep1|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,1000.0,0.011224553549443142,0.11258647066870517
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,50.0,2.432728879935143,0.15578674152875144
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,100.0,0.37406424966740137,0.16862495357136661
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,150.0,0.1344180968652521,0.17828064485677966
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,200.0,0.06964143646798915,0.17267375427596598
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,250.0,0.044072279482939625,0.16304824885458744
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,300.0,0.03164518058135711,0.15336823094160537
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,400.0,0.020542164697655768,0.13799931982160454
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,500.0,0.016002502329563,0.12788358271377626
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,600.0,0.013794702550891758,0.12154622632061597
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,750.0,0.012223075337813883,0.11629871707171135
+Takei|rep2|Takei25kb_20ROIs|scNanoHi-C|all|direct_only|MC1,all,1000.0,0.011274376493742527,0.11275015375199263
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,50.0,5.556071525491084,0.2910328976612514
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,100.0,0.849740206228824,0.28418469990033063
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,150.0,0.30738476693559297,0.29420538826352505
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,200.0,0.1599688807916742,0.2861287123248649
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,250.0,0.10135537409663875,0.2716615963845002
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,300.0,0.07276579089247265,0.2564385511896165
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,400.0,0.04707605952892056,0.23064961808568218
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,500.0,0.03658458350149784,0.21327116052544576
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,600.0,0.03150680077083782,0.20226672520220865
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,750.0,0.027941010114026908,0.19321881991830084
+Takei|rep1|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,1000.0,0.02584488441967237,0.18728972595665133
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,50.0,5.601434074804873,0.2591541945964002
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,100.0,0.8612945945333456,0.28051080344072676
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,150.0,0.30950185787719947,0.2965732287394861
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,200.0,0.16035157820815324,0.28724606008314224
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,250.0,0.10147779725319954,0.2712338495408204
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,300.0,0.07286401467659352,0.2551309564364377
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,400.0,0.0472989745206504,0.22956448175417207
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,500.0,0.03684626041573045,0.21273676151814452
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,600.0,0.03176273260768081,0.2021944491504602
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,750.0,0.02814401196156437,0.1934651181451894
+Takei|rep2|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,1000.0,0.025959603301915067,0.1875620158652928
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,50.0,5.584664742413899,0.267230447461547
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,100.0,0.8570087630134892,0.28172955016801127
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,150.0,0.3087198506459443,0.2957782457173886
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,200.0,0.16021061675850415,0.28687528421598707
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,250.0,0.10143273800079693,0.2713752695021105
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,300.0,0.07282785904176114,0.25556328154980756
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,400.0,0.047216745661384035,0.22992661677546966
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,500.0,0.03674958661485804,0.21291638478526323
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,600.0,0.03166812384068718,0.20221884127066475
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,750.0,0.028069009758466594,0.19338193582883104
+Takei|merged|Takei25kb_20ROIs|Lee_2023_ESC|all|all|MC1,all,1000.0,0.02591729369371441,0.1874703417273735
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,50.0,8.220799144558933,0.31324578690027605
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,100.0,1.219130567687711,0.2878094824816324
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,150.0,0.42662514828209575,0.28539965169212356
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,200.0,0.21441155759544958,0.2815213491339187
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,250.0,0.13098633233533183,0.2691093209875471
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,300.0,0.09092026461250792,0.2545558637243828
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,400.0,0.05575726983648088,0.22946940530738913
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,500.0,0.041519521644577284,0.21213158202758745
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,600.0,0.03456525634037656,0.20099273995008568
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,750.0,0.029420016196806734,0.1911587847390872
+Hafner|WT pooled traces|Hafner30_chr3|Lee_2023_ESC|all|all|MC1,all,1000.0,0.025916525539282496,0.18355047618187076
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,50.0,6.794294794593871,0.29343964397220995
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,100.0,1.1999920825775345,0.2579316529432527
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,150.0,0.4602683094104893,0.2662003934464563
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,200.0,0.2434617117626724,0.27114338057252496
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,250.0,0.15210572316384605,0.2666665408784225
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,300.0,0.10653184893248531,0.2575528427663753
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,400.0,0.06513981084218547,0.23766689639325667
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,500.0,0.0478873786896512,0.2207331220914547
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,600.0,0.03938286366001116,0.20844473452343892
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,750.0,0.03317706327739448,0.19723151570934971
+Hafner|WT pooled traces|Hafner30_chr6|Lee_2023_ESC|all|all|MC1,all,1000.0,0.02909644668014505,0.1893787548043515
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,50.0,1.1469343164943515,0.3296723843285954
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,100.0,0.19464035209284533,0.28725041109727173
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,150.0,0.07793535155390231,0.26067831582048545
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,200.0,0.044425016355833354,0.2433486367232713
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,250.0,0.03024852491732556,0.22951321059015806
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,300.0,0.023013226423164255,0.2177352687361233
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,400.0,0.01628161009630672,0.2009944178384795
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,500.0,0.01342675358327699,0.1903103840573328
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,600.0,0.012056275095809713,0.1838782322813884
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,750.0,0.011091117767025684,0.17852317653794936
+"Huang|129 allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,1000.0,0.010570247763489452,0.17494283729609397
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,50.0,1.17247521123285,0.2684699802868149
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,100.0,0.19806161833058944,0.27124995399931096
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,150.0,0.07915916941075267,0.26133233619266427
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,200.0,0.044492124892171137,0.24573049821761475
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,250.0,0.030101680913047428,0.23095917647474817
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,300.0,0.022836230907150496,0.21888105453198772
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,400.0,0.016032208888321672,0.20112592826544898
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,500.0,0.013235796920439562,0.1899512214649988
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,600.0,0.011902167583696466,0.18328461903552032
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,750.0,0.011007230969492627,0.17806220629506692
+"Huang|CAST allele, accession-stratified|Huang5kb_Sox2|Lee_2023_ESC|all|all|MC1",all,1000.0,0.010548349965043646,0.17478718069401433
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,50.0,0.22660579142602444,0.07211948586351717
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,100.0,0.04317980726125349,0.06542141902445615
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,150.0,0.018915910024022608,0.05777954525358122
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,200.0,0.011721224532256491,0.05212758607956884
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,250.0,0.00875862627387048,0.04873198290718411
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,300.0,0.00723828931392455,0.0468216522682632
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,400.0,0.005709556107462582,0.04500787790308383
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,500.0,0.004933453756077716,0.04407412181815215
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,600.0,0.0044680296498556295,0.04336660422287429
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,750.0,0.004070826488111115,0.04243266119042676
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|G1|all|MC1,G1,1000.0,0.003818293898691005,0.04156887776391978
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,50.0,0.28020446538139976,0.038931166905954176
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,100.0,0.05339305201677158,0.0353154511956092
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,150.0,0.023390057341999608,0.03119025452114616
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,200.0,0.014493625396809201,0.028139243226285773
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,250.0,0.010830288922013433,0.026306246328600312
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,300.0,0.008950349303610954,0.025275021548516154
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,400.0,0.007060027489098521,0.024295919275460993
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,500.0,0.00610035499757689,0.02379186390739139
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,600.0,0.005524844936519386,0.023409935427718253
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,750.0,0.005033692001353752,0.02290577914261
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|early-S|all|MC1,early-S,1000.0,0.004721428317515193,0.022439496052190026
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,50.0,0.41477794482977215,0.04329797079844713
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,100.0,0.07903607229656852,0.03927669001793039
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,150.0,0.03462357354141269,0.03468878116895533
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,200.0,0.021454462358543737,0.031295546173720865
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,250.0,0.016031739447374186,0.029256946962416697
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,300.0,0.013248923369608683,0.028110052482665307
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,400.0,0.010450738850232354,0.027021126950845402
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,500.0,0.009030165544231673,0.02646053305289727
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,600.0,0.008178255921630295,0.02603576468672087
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,750.0,0.00745121752569389,0.025475058552142302
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|late-S/G2|all|MC1,late-S/G2,1000.0,0.006988983318072552,0.02495647374625697
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,50.0,0.23553886382471928,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,100.0,0.044882007112365355,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,150.0,0.019661597910763814,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,200.0,0.012183289277773759,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,250.0,0.009103901838652936,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,300.0,0.0075236313701759925,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,400.0,0.005934633665063417,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,500.0,0.0051279364270691245,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,600.0,0.004644164743714011,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,750.0,0.004231303356385211,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|post-M|all|MC1,post-M,1000.0,0.003968815629057443,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,50.0,0.3601960573350213,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,100.0,0.06863547588132574,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,150.0,0.030067352509749082,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,200.0,0.01863120460023887,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,250.0,0.013922074240317769,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,300.0,0.011505457368581695,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,400.0,0.009075494435068216,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,500.0,0.007841858678020378,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,600.0,0.007102054425909728,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,750.0,0.0064706892170991485,0.0
+Murphy|pooled biological replicates|Murphy|Nagano_scHi-C|pre-M|all|MC1,pre-M,1000.0,0.006069281810495323,0.0
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,50.0,0.28699712371371866,1.1247508556526928
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,100.0,0.054687395271351774,1.0202900942059197
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,150.0,0.023957074244036813,0.9011100423840378
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,200.0,0.014844976847197903,0.8129640185879873
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,250.0,0.011092834532010768,0.7600073519136796
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,300.0,0.009167321808640754,0.7302144880991475
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,400.0,0.007231175206123482,0.7019274829330664
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,500.0,0.006248238533793887,0.6873649421311899
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,600.0,0.005658777077614058,0.6763307394999609
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,750.0,0.005155717715215173,0.6617652831285142
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|all|MC1,all,1000.0,0.00483588420014277,0.6482940119952043
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,50.0,0.20549821781165328,0.1489117134152747
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,100.0,0.039157752243657876,0.1350816008232052
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,150.0,0.01715395610041682,0.11930272354338406
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,200.0,0.010629431563911534,0.10763260534054307
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,250.0,0.007942789451373212,0.10062139220689618
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,300.0,0.006564066808072777,0.09667695742307429
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,400.0,0.005177730000613098,0.0929318912286383
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,500.0,0.0044739189945246305,0.09100387944577208
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,600.0,0.004051847591347614,0.08954300301102232
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,750.0,0.0036916425792250635,0.08761460522048325
+Murphy|pooled biological replicates|Murphy|scNanoHi-C|all|direct_only|MC1,all,1000.0,0.0034626325581721103,0.08583107239962685
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,50.0,0.4262436129159885,0.29105975258011624
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,100.0,0.08122085907968103,0.264027700789958
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,150.0,0.03558066975911892,0.23318663388040445
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,200.0,0.02204752606271981,0.2103764624117093
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,250.0,0.016474903327323813,0.1966724903522729
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,300.0,0.0136151621239812,0.18896277977332093
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,400.0,0.010739627650628114,0.18164275091226773
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,500.0,0.009279785569077112,0.17787429899117774
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,600.0,0.008404326688146172,0.1750189001518493
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,750.0,0.007657190837565298,0.17124969374815233
+Murphy|pooled biological replicates|Murphy|Lee_2023_ESC|all|all|MC1,all,1000.0,0.0071821791328066514,0.16776363741550296

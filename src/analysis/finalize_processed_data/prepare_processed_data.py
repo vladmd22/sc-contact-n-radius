@@ -664,7 +664,7 @@ def run_fish() -> None:
 
 
 def read_mm10_chromsizes() -> list[tuple[str, int]]:
-    path = ROOT / "DATA" / "E14_mine" / "WT.mm10.mapq_30.1000.mcool"
+    path = ROOT / "data" / "raw" / "E14_mine" / "WT.mm10.mapq_30.1000.mcool"
     with h5py.File(path, "r") as handle:
         group = handle["resolutions/1000"]
         names = [x.decode() if isinstance(x, bytes) else str(x) for x in group["chroms/name"][:]]
@@ -686,7 +686,7 @@ def read_mm9_chromsizes() -> list[tuple[str, int]]:
 
 def process_ulyanov() -> None:
     directory = SCHIC_OUT / "drosophila_ulyanov_10kb_dm3"
-    paths = sorted((ROOT / "DATA" / "Ulyanov").glob("*.cool"))
+    paths = sorted((ROOT / "data" / "raw" / "Ulyanov").glob("*.cool"))
     if len(paths) != 20:
         raise ValueError(f"Expected 20 Ulyanov coolers, found {len(paths)}")
     reference_bins: pd.DataFrame | None = None
@@ -771,6 +771,29 @@ def load_nagano_fends(chromosomes: list[str]) -> tuple[np.ndarray, np.ndarray]:
     return fend_chrom, fend_coord
 
 
+def export_nagano_annotation(qc: pd.DataFrame) -> None:
+    """Package the small processed annotation needed by supplementary analyses."""
+    selected = qc[qc.group.notna() & qc.passed_qc.eq(1)].copy()
+    annotation = pd.DataFrame({
+        "cell": selected.cell_nm.astype(str).str.replace(".", "_", regex=False),
+        "cell_cycle": selected.group,
+    })
+    expected = {"G1": 404, "early-S": 882, "late-S/G2": 649, "post-M": 29, "pre-M": 28}
+    assert annotation.cell.is_unique and annotation.cell_cycle.notna().all()
+    assert annotation.cell_cycle.value_counts().to_dict() == expected
+    OUT.mkdir(parents=True, exist_ok=True)
+    annotation.to_csv(OUT / "nagano_cell_cycle_annotation.csv", index=False)
+    source = ROOT / "downloads" / "nagano" / "GSE94489_2i_diploids_features_table.txt.gz"
+    write_json(OUT / "nagano_cell_cycle_annotation_manifest.json", {
+        "schema_version": "nagano-cell-cycle-annotation-v1",
+        "source": "downloads/nagano/GSE94489_2i_diploids_features_table.txt.gz",
+        "source_sha256": sha256(source),
+        "filters": {"group": "not null", "passed_qc": 1},
+        "cell_id_normalization": "periods replaced by underscores",
+        "rows": len(annotation), "phase_counts": expected,
+    })
+
+
 def process_nagano() -> None:
     directory = SCHIC_OUT / "mouse_nagano_30kb_mm9"
     chromsizes = read_mm9_chromsizes()
@@ -782,9 +805,10 @@ def process_nagano() -> None:
     qc = pd.read_csv(
         ROOT / "downloads" / "nagano" / "GSE94489_2i_diploids_features_table.txt.gz", sep="\t"
     )
+    export_nagano_annotation(qc)
     qc_map = dict(zip(qc.cell_nm, qc.passed_qc.astype(int)))
     rows: list[dict[str, Any]] = []
-    paths = sorted((ROOT / "DATA" / "nagano_schic_archives").glob("*.tar.gz"))
+    paths = sorted((ROOT / "data" / "raw" / "nagano_schic_archives").glob("*.tar.gz"))
     if len(paths) != 6:
         raise ValueError(f"Expected six Nagano archives, found {len(paths)}")
     for path in paths:
@@ -880,7 +904,7 @@ def process_scnano() -> None:
         "align2_chrom", "align2_start", "align2_end", "align2_align_idx",
     ]
     rows: list[dict[str, Any]] = []
-    paths = sorted((ROOT / "DATA" / "scnano_schic_archives").glob("*.tar.gz"))
+    paths = sorted((ROOT / "data" / "raw" / "scnano_schic_archives").glob("*.tar.gz"))
     if len(paths) != 3:
         raise ValueError(f"Expected three scNano archives, found {len(paths)}")
     for path in paths:
@@ -954,12 +978,15 @@ def process_lee() -> None:
     chromsizes = read_mm10_chromsizes()
     bins = fixed_bins(chromsizes, 1_000)
     offsets = bins.groupby("chrom", sort=False).bin_id.min().to_dict()
-    manifest = pd.read_csv(ROOT / "DATA" / "GSE210585" / "download_manifest.csv")
+    manifest = pd.read_csv(ROOT / "data" / "raw" / "GSE210585" / "download_manifest.csv")
     if len(manifest) != 282 or manifest.gsm.nunique() != 282:
         raise ValueError("Unexpected Lee 2023 manifest")
     rows: list[dict[str, Any]] = []
     for index, item in enumerate(manifest.itertuples(index=False), 1):
-        path = ROOT / item.local_path
+        # Historical manifests were written on Windows; normalize their separators
+        # so the same full data package also works on Linux and macOS.
+        local_path = Path(str(item.local_path).replace("\\", "/"))
+        path = ROOT / local_path
         if path.stat().st_size != int(item.expected_bytes):
             raise ValueError(f"Lee source size mismatch: {path}")
         accumulated: dict[int, int] = {}

@@ -227,7 +227,7 @@
   },
   "noise_convention": "independent XYZ Gaussian; per-axis sigma = target mean 3-D displacement / 1.6",
   "fish_cell_sampling": "whole cells without replacement from the 11,571-cell held-out cohort excluding all synthetic-reference cells; detected-count stratified; native NaN masks unchanged; mean sparsity matched to that cohort within 0.0005",
-  "nagano_sampling": "independent whole-cell subsets without replacement; full cohort deterministic",
+  "nagano_sampling": "independent whole-G1-cell subsets without replacement from exactly 404 QC-passing cells; stochastic levels 20/50/100/200/400; full 404-cell cohort deterministic",
   "lee_sampling": "global multivariate-hypergeometric sampling of cell-labelled matched-region off-diagonal valid-pair counts (MIN_SEP=1) before MC1 thresholding; all 94 ESC cells retained",
   "artificial_sparsity": "fixed cohort of 60 initially complete cells sampled from 595; nested uniform masks without replacement; exact rounded locus count per cell",
   "uncertainty": "sample SD among replicates with a unique valid q2/q3 intersection, conditional on fixed reference graphs; FISH noise/sparsity SDs are additionally conditional on fixed 60-cell cohorts; deterministic references have SD=0",
@@ -235,5 +235,43 @@
   "lee_depth_note": "Processed files contain valid-pair contact counts, not raw sequencing reads.",
   "q_interpretation": "operational contact recovery, not biochemical ligation probability",
   "runtime_seconds": 573.5343008041382,
-  "minimum_unique_valid_fraction": 0.89
+  "minimum_unique_valid_fraction": 0.89,
+  "figure_role": "supplementary",
+  "figure_stem": "figS_sensitivity",
+  "nagano_cell_cycle": "G1",
+  "nagano_n_cells": 404,
+  "nagano_cell_levels": [
+    20,
+    50,
+    100,
+    200,
+    400,
+    404
+  ],
+  "nagano_stochastic_cell_levels": [
+    20,
+    50,
+    100,
+    200,
+    400
+  ],
+  "nagano_g1_source": "GSE94489_2i_diploids_features_table.txt.gz; group=G1 and passed_qc=1; packaged verified cell-ID cache",
+  "nagano_analysis": "matched-recovery per-cell graph counts with the pooled Hafner WT 30 kb FISH reference",
+  "nagano_input_files": [
+    "src/figures/cache/nagano_g1_cells.csv",
+    "src/figures/cache/hic_all_regions_per_cell.csv.gz",
+    "src/figures/cache/hafner_wt_trace_metrics.csv.gz"
+  ],
+  "nagano_g1_update_runtime_seconds": 1.805783748626709,
+  "runtime_seconds_note": "runtime_seconds is the original full-run time; nagano_g1_update_runtime_seconds records the targeted G1 update",
+  "non_nagano_reuse": {
+    "replicate_rows": 2804,
+    "sha256_before": "1f61c28bded8188b0274385ea24a26c6679ec92959a27454bf7bd1659d44d18b",
+    "sha256_after": "1f61c28bded8188b0274385ea24a26c6679ec92959a27454bf7bd1659d44d18b",
+    "value_exact": true,
+    "baseline_value_exact": true,
+    "summary_value_match": true
+  },
+  "summary_rows": 44,
+  "replicate_rows": 3806
 }

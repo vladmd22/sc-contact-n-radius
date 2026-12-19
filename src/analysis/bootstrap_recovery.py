@@ -4,7 +4,8 @@ The original pooled-count point estimates are regression-tested before any
 bootstrap is run. FISH radius curves are resampled jointly. Takei cells are
 resampled across all 20 ROIs and both haplotypes. Multi-accession populations
 are stratified by accession/replicate before pooling. Unpaired Hi-C cells are
-resampled independently. MIN_COUNT 1 and 2 share cohort draws.
+resampled independently. Nagano cells are resampled within each source cell-cycle
+phase; MIN_COUNT 1 and 2 share cohort draws.
 
 Standard deviations and percentile intervals are conditional on a unique valid
 intersection; no-valid and nonunique outcomes are retained and counted.
@@ -17,6 +18,7 @@ import json
 import sys
 import time
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -30,13 +32,16 @@ sys.path.insert(0, str(ROOT / "src" / "analysis" / "theory"))
 from recovery import solve_all_intersections
 # Avoid pyarrow/raw-data imports when the packaged Huang cache is present.
 MESC_RADII = np.array([50, 100, 150, 200, 250, 300, 400, 500, 600, 750, 1000], dtype=float)
-
 DROS_RADII = np.array([100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 900, 1000], dtype=float)
+NAGANO_PHASES = ["G1", "early-S", "late-S/G2", "post-M", "pre-M"]
+NAGANO_MAIN_PHASES = ["G1", "early-S", "late-S/G2"]
+NAGANO_QC_COUNTS = {"G1": 404, "early-S": 882, "late-S/G2": 649, "post-M": 29, "pre-M": 28}
+NAGANO_REFERENCE = CACHE / "nagano_pooled_original_curves.csv"
 SEED = 20261207
 COUNT_NAMES = ["edges", "pairs", "closed", "connected"]
 IDENTITY = ["family", "comparison_id", "organism", "fish_dataset", "fish_group", "fish_sampling_unit",
-            "region_key", "region_label", "resolution", "resolution_kb", "hic_protocol", "contact_class",
-            "min_count", "min_sep", "n_fish_units", "n_hic_cells", "radii_nm"]
+            "region_key", "region_label", "resolution", "resolution_kb", "hic_protocol", "cell_cycle",
+            "contact_class", "min_count", "min_sep", "n_fish_units", "n_hic_cells", "radii_nm"]
 
 
 @dataclass
@@ -107,21 +112,78 @@ def hic_population(name, frame, id_columns, pool_regions=False):
     return HIC[name]
 
 
+@lru_cache(maxsize=1)
+def nagano_annotation():
+    """Load the processed QC-passing phases, or derive them from the source table."""
+    processed = ROOT / "data" / "processed" / "nagano_cell_cycle_annotation.csv"
+    if processed.is_file():
+        annotation = pd.read_csv(processed, usecols=["cell", "cell_cycle"], dtype={"cell": str})
+    else:
+        filename = Path("downloads/nagano/GSE94489_2i_diploids_features_table.txt.gz")
+        candidates = [ROOT / filename, ROOT.parent / filename]
+        path = next((candidate for candidate in candidates if candidate.is_file()), None)
+        if path is None:
+            raise FileNotFoundError(
+                "Nagano cell-cycle annotation not found; expected the processed CSV or source table: "
+                + " or ".join(map(str, [processed, *candidates]))
+            )
+        source = pd.read_csv(path, sep="\t", usecols=["cell_nm", "group", "passed_qc"])
+        source = source[source.group.notna() & source.passed_qc.eq(1)].copy()
+        annotation = pd.DataFrame({
+            "cell": source.cell_nm.astype(str).str.replace(".", "_", regex=False),
+            "cell_cycle": source.group,
+        })
+    assert annotation.cell.is_unique and annotation.cell_cycle.notna().all()
+    counts = annotation.cell_cycle.value_counts().to_dict()
+    assert counts == NAGANO_QC_COUNTS, counts
+    return annotation[["cell", "cell_cycle"]]
+
+
+def annotate_nagano(frame):
+    """Attach source cell-cycle labels and fail on any unmatched Hi-C cell."""
+    frame = frame.copy()
+    frame["cell"] = frame.cell.astype(str).str.replace(".", "_", regex=False)
+    frame = frame.merge(nagano_annotation(), on="cell", how="left", validate="many_to_one")
+    assert frame.cell_cycle.notna().all(), "Unannotated Nagano cells"
+    return frame
+
+
+def hic_cell_cycle_populations(base_key, frame, id_columns, pool_regions=False):
+    """Create independent whole-cell populations for each requested Nagano phase."""
+    dataset = frame.dataset.unique().tolist()
+    assert len(dataset) == 1, dataset
+    if dataset[0] == "Nagano_scHi-C":
+        frame = annotate_nagano(frame)
+        phases = NAGANO_PHASES
+    else:
+        phases = ["all"]
+    result = []
+    for phase in phases:
+        subset = frame[frame.cell_cycle.eq(phase)].copy() if phase != "all" else frame.copy()
+        assert not subset.empty, (base_key, phase)
+        hic_key = f"{base_key}|{phase}" if phase != "all" else base_key
+        hic_population(hic_key, subset, id_columns, pool_regions=pool_regions)
+        assert HIC[hic_key].n == (NAGANO_QC_COUNTS[phase] if phase != "all" else HIC[hic_key].n)
+        result.append((phase, hic_key))
+    return result
+
+
 def add_comparison(family, organism, fish_dataset, fish_group, fish_unit, region_key, region_label,
-                   resolution, resolution_kb, protocol, contact_class, fish_parts, hic_key, radii, mc):
+                   resolution, resolution_kb, protocol, contact_class, fish_parts, hic_key, radii, mc,
+                   cell_cycle="all"):
     fish_units = sum(POPULATIONS[x].n for x in fish_parts)
-    key = f"{family}|{fish_group}|{region_key}|{protocol}|{contact_class}|MC{mc}"
+    key = f"{family}|{fish_group}|{region_key}|{protocol}|{cell_cycle}|{contact_class}|MC{mc}"
     meta = dict(family=family, comparison_id=key, organism=organism, fish_dataset=fish_dataset,
                 fish_group=fish_group, fish_sampling_unit=fish_unit, region_key=region_key,
                 region_label=region_label, resolution=resolution, resolution_kb=resolution_kb,
-                hic_protocol=protocol, contact_class=contact_class, min_count=mc, min_sep=1,
-                n_fish_units=fish_units, n_hic_cells=HIC[hic_key].n,
+                hic_protocol=protocol, cell_cycle=cell_cycle, contact_class=contact_class,
+                min_count=mc, min_sep=1, n_fish_units=fish_units, n_hic_cells=HIC[hic_key].n,
                 radii_nm=";".join(str(int(x)) for x in radii))
     COMPARISONS.append(Comparison(meta, np.asarray(radii, dtype=float), fish_parts, hic_key))
 
 
 def build_comparisons():
-    dros = pd.read_csv(SUP / "source_data" / "fig07_drosophila_graph_metrics.csv.gz")
+    dros = pd.read_csv(ROOT / "data" / "processed" / "drosophila_graph_metrics.csv.gz")
     fish_metrics = ["n_pairs", "n_possible_pairs", "n_closed_triples", "n_open_triples"]
     fish = dros[dros.dataset.eq("Drosophila ORCA native") & dros.region.eq("700 kb")].copy()
     fish["connected"] = fish.n_closed_triples + fish.n_open_triples
@@ -153,12 +215,12 @@ def build_comparisons():
             classes = ["all"] if dataset == "Nagano_scHi-C" else ["all", "direct_only"]
             for contact_class in classes:
                 subset = hic[hic.region_key.eq(region) & hic.dataset.eq(dataset) & hic.contact_class.eq(contact_class)]
-                hkey = f"Hafner|{region}|{dataset}|{contact_class}"
-                hic_population(hkey, subset, ["cell"])
-                for mc in [1, 2]:
-                    add_comparison("Hafner", "Mus musculus", "Hafner 2023 WT multiplexed FISH", "WT pooled traces",
-                                   "whole trace, all radii jointly", region, region.replace("Hafner30_", ""), "30 kb", 30,
-                                   dataset, contact_class, [f"Hafner|{region}"], hkey, MESC_RADII, mc)
+                base_key = f"Hafner|{region}|{dataset}|{contact_class}"
+                for phase, hkey in hic_cell_cycle_populations(base_key, subset, ["cell"]):
+                    for mc in [1, 2]:
+                        add_comparison("Hafner", "Mus musculus", "Hafner 2023 WT multiplexed FISH", "WT pooled traces",
+                                       "whole trace, all radii jointly", region, region.replace("Hafner30_", ""), "30 kb", 30,
+                                       dataset, contact_class, [f"Hafner|{region}"], hkey, MESC_RADII, mc, phase)
 
     fish = pd.read_csv(ROOT / "data" / "processed" / "takei_fish_per_trace.csv.gz")
     for rep in [1, 2]:
@@ -172,12 +234,13 @@ def build_comparisons():
         classes = ["all"] if dataset == "Nagano_scHi-C" else ["all", "direct_only"]
         for contact_class in classes:
             subset = hic[hic.dataset.eq(dataset) & hic.contact_class.eq(contact_class)]
-            hkey = f"Takei|20ROIs|{dataset}|{contact_class}"
-            hic_population(hkey, subset, ["cell"], pool_regions=True)
-            for mc in [1, 2]:
-                add_comparison("Takei", "Mus musculus", "Takei 2021 mESC DNA seqFISH+", "merged whole cells",
-                               "whole cell across 20 ROIs and both haplotypes", "Takei25kb_20ROIs", "20 ROIs x 60 loci",
-                               "25 kb", 25, dataset, contact_class, ["Takei|rep1", "Takei|rep2"], hkey, MESC_RADII, mc)
+            base_key = f"Takei|20ROIs|{dataset}|{contact_class}"
+            for phase, hkey in hic_cell_cycle_populations(base_key, subset, ["cell"], pool_regions=True):
+                for mc in [1, 2]:
+                    add_comparison("Takei", "Mus musculus", "Takei 2021 mESC DNA seqFISH+", "merged whole cells",
+                                   "whole cell across 20 ROIs and both haplotypes", "Takei25kb_20ROIs", "20 ROIs x 60 loci",
+                                   "25 kb", 25, dataset, contact_class, ["Takei|rep1", "Takei|rep2"], hkey,
+                                   MESC_RADII, mc, phase)
 
     if not ((CACHE / 'huang_fish_per_trace.csv.gz').is_file() and
             (CACHE / 'huang_hic_per_cell.csv.gz').is_file()):
@@ -198,15 +261,16 @@ def build_comparisons():
         classes = ["all"] if dataset == "Nagano_scHi-C" else ["all", "direct_only"]
         for contact_class in classes:
             subset = hic[hic.dataset.eq(dataset) & hic.contact_class.eq(contact_class)]
-            hkey = f"Huang|Sox2|{dataset}|{contact_class}"
-            hic_population(hkey, subset, ["cell"])
-            for allele in ["129", "CAST"]:
-                parts = [f"Huang|{acc}|{allele}" for acc in sorted(fish.accession.unique())]
-                for mc in [1, 2]:
-                    add_comparison("Huang", "Mus musculus", "Huang 2021 engineered Sox2 multiplexed DNA-FISH",
-                                   f"{allele} allele, accession-stratified", "whole cell; same cell draw for both alleles",
-                                   "Huang5kb_Sox2", "Sox2–super-enhancer, 41 reference bins", "5 kb", 5, dataset,
-                                   contact_class, parts, hkey, MESC_RADII, mc)
+            base_key = f"Huang|Sox2|{dataset}|{contact_class}"
+            for phase, hkey in hic_cell_cycle_populations(base_key, subset, ["cell"]):
+                for allele in ["129", "CAST"]:
+                    parts = [f"Huang|{acc}|{allele}" for acc in sorted(fish.accession.unique())]
+                    for mc in [1, 2]:
+                        add_comparison("Huang", "Mus musculus", "Huang 2021 engineered Sox2 multiplexed DNA-FISH",
+                                       f"{allele} allele, accession-stratified", "whole cell; same cell draw for both alleles",
+                                       "Huang5kb_Sox2", "Sox2–super-enhancer, 41 reference bins", "5 kb", 5, dataset,
+                                       contact_class, parts, hkey, MESC_RADII, mc, phase)
+    assert len(COMPARISONS) == 76, len(COMPARISONS)
 
 
 def sum_counts(population):
@@ -226,6 +290,55 @@ def curve_values(f, h):
     return q2, q3
 
 
+def pooled_nagano_id(meta):
+    return (f"{meta['family']}|{meta['fish_group']}|{meta['region_key']}|"
+            f"{meta['hic_protocol']}|{meta['contact_class']}|MC{meta['min_count']}")
+
+
+def pooled_nagano_curves(comparisons):
+    """Sum phase Hi-C counts only; retain one copy of each repeated FISH curve."""
+    groups = {}
+    for comp in comparisons:
+        if comp.meta["hic_protocol"] == "Nagano_scHi-C":
+            groups.setdefault(pooled_nagano_id(comp.meta), []).append(comp)
+    rows = []
+    for comparison_id, comps in groups.items():
+        assert [comp.meta["cell_cycle"] for comp in comps] == NAGANO_PHASES
+        radii = comps[0].radii
+        fish, hic, _ = original_curves(comps[0])
+        pooled_hic = np.zeros(4, dtype=np.int64)
+        for comp in comps:
+            current_fish, current_hic, _ = original_curves(comp)
+            assert np.array_equal(comp.radii, radii)
+            assert np.array_equal(current_fish, fish), comparison_id
+            pooled_hic += current_hic
+        q2, q3 = curve_values(fish, pooled_hic)
+        for i, radius in enumerate(radii):
+            rows.append(dict(comparison_id=comparison_id, family=comps[0].meta["family"],
+                             radius_nm=radius, q2=q2[i], q3=q3[i]))
+    return pd.DataFrame(rows)
+
+
+def nagano_regression_checks(comparisons):
+    """Verify that the five phase curves exactly reconstruct every old pooled curve."""
+    pooled = pooled_nagano_curves(comparisons)
+    reference = pd.read_csv(NAGANO_REFERENCE)
+    reference = reference[reference.comparison_id.isin(pooled.comparison_id)].copy()
+    merged = pooled.merge(reference[["comparison_id", "radius_nm", "q2", "q3"]],
+                          on=["comparison_id", "radius_nm"], suffixes=("_new", "_old"),
+                          validate="1:1")
+    assert len(merged) == len(pooled) and len(merged) == len(reference)
+    assert np.allclose(merged.q2_new, merged.q2_old, rtol=1e-12, atol=1e-12, equal_nan=True)
+    assert np.allclose(merged.q3_new, merged.q3_old, rtol=1e-12, atol=1e-12, equal_nan=True)
+    checks = []
+    for comparison_id, group in merged.groupby("comparison_id", sort=False):
+        checks.append(dict(family=group.family.iloc[0], comparison=comparison_id, n_radii=len(group),
+                           max_abs_q2_difference=float(np.max(np.abs(group.q2_new - group.q2_old))),
+                           max_abs_q3_difference=float(np.nanmax(np.abs(group.q3_new - group.q3_old))),
+                           passed=True))
+    return checks
+
+
 def regression_check(original_rows):
     current = pd.DataFrame(original_rows)
     checks = []
@@ -238,7 +351,7 @@ def regression_check(original_rows):
          {"dataset": "hic_protocol", "fish_replicate": "fish_group"}),
     ]
     for family, filename, keys, rename in specifications:
-        new = current[current.family.eq(family)].copy()
+        new = current[current.family.eq(family) & ~current.hic_protocol.eq("Nagano_scHi-C")].copy()
         if family == "Drosophila":
             new["fish_group"] = new.fish_group.replace({"rep1": "10kb_rpt1", "rep2": "10kb_rpt2"})
         if family == "Takei":
@@ -247,11 +360,13 @@ def regression_check(original_rows):
         if family == "Takei":
             old = old[old.resolution.eq("25 kb")].copy()
         old = old.rename(columns=rename)
+        if "hic_protocol" in old:
+            old = old[~old.hic_protocol.eq("Nagano_scHi-C")].copy()
         for column in ["min_count", "radius_nm"]:
             old[column] = pd.to_numeric(old[column])
             new[column] = pd.to_numeric(new[column])
         merged = new.merge(old[keys + ["q2", "q3"]], on=keys, suffixes=("_new", "_old"), validate="1:1")
-        expected = {"Drosophila": 6, "Hafner": 12, "Takei": 6}[family]
+        expected = {"Drosophila": 6, "Hafner": 8, "Takei": 4}[family]
         assert len(new) == expected * (13 if family == "Drosophila" else 11), (family, len(new))
         assert len(merged) == len(new), (family, len(merged), len(new))
         for q in ["q2", "q3"]:
@@ -262,8 +377,10 @@ def regression_check(original_rows):
                        max_abs_q2_difference=float(np.max(np.abs(group.q2_new - group.q2_old))),
                        max_abs_q3_difference=float(np.nanmax(np.abs(group.q3_new - group.q3_old))), passed=True)
             checks.append(row)
+    checks.extend(nagano_regression_checks(COMPARISONS))
+    assert len(checks) == 28, len(checks)
     pd.DataFrame(checks).to_csv(HERE / "point_estimate_regression.csv", index=False)
-    print("Exact curve regressions passed:", len(checks), "comparisons", flush=True)
+    print("Exact curve regressions passed:", len(checks), "comparisons (18 unchanged + 10 pooled Nagano)", flush=True)
 
 
 def sample_counts(population, n_bootstrap):
@@ -382,10 +499,12 @@ def main():
         raise ValueError("At least two bootstrap replicates are required for SD")
     run_bootstrap(args.n_bootstrap, original_rows)
     metadata = dict(status="completed", n_bootstrap=args.n_bootstrap, seed=SEED, runtime_seconds=time.time() - started,
-                    n_comparisons=len(COMPARISONS), n_existing_curve_regressions=24,
+                    n_comparisons=len(COMPARISONS), n_existing_curve_regressions=28,
+                    n_unchanged_curve_regressions=18, n_pooled_nagano_regressions=10,
                     estimand="pooled graph-count ratios",
                     fish_bootstrap="joint across all radii; replicate/accession-stratified whole-cell resampling",
-                    hic_bootstrap="independent whole-cell resampling; regional counts summed within cell before pooling for Takei",
+                    hic_bootstrap="independent whole-cell resampling within each Nagano phase; regional counts summed within cell before pooling for Takei",
+                    nagano_phases=NAGANO_PHASES, nagano_phase_counts=NAGANO_QC_COUNTS,
                     paired_modalities=False, min_count_paired_cohorts=True,
                     uncertainty="mean, sample SD and 2.5/97.5 percentiles conditional on unique valid intersection",
                     no_solution_policy="retained as no_valid_intersection or nonunique_valid; never silently discarded",

@@ -16,22 +16,3 @@ Thumbs.db
 
 # Matplotlib runtime configuration
 src/figures/.mplconfig/
-
-# All datasets and generated tables stay local. Use notebook 00 and
-# src/download_raw_data.sh to obtain or rebuild the required inputs.
-data/
-DATA/
-downloads/
-
-# Runtime figure output and other generated artifacts
-results/
-results.zip
-src/figures/*.png
-src/figures/*.pdf
-src/figures/*.svg
-src/figures/cache/*_preview.png
-transitivity_fish_counts.zip
-transitivity_output/
-synthetic_HiC_cutoff_benchmark/
-combined_benchmark_results/
-ps_code/

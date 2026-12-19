@@ -1,9 +1,10 @@
-"""Main sensitivity analysis for operational capture radius and recovery probability.
+"""Supplementary sensitivity analysis for capture radius and contact recovery.
 
 Rows: HCT116 localization noise, HCT116 cell number at matched native sparsity,
-Nagano scHi-C cell number, Lee 2023 mESC regional valid-pair depth, and artificial
-HCT116 sparsity in initially complete cells. Error bars are sample SDs over
-independent replicates with a unique valid q2/q3 intersection.
+Nagano G1 scHi-C cell number (404 QC-passing cells), Lee 2023 mESC regional
+valid-pair depth, and artificial HCT116 sparsity in initially complete cells.
+Error bars are sample SDs over independent replicates with a unique valid
+q2/q3 intersection.
 """
 from __future__ import annotations
 
@@ -20,6 +21,8 @@ from scipy.spatial.distance import pdist, squareform
 ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT / "src" / "figures"
 CACHE = HERE / "cache"
+OUTPUT_DIR = ROOT / "results" / "figures"
+SOURCE_DIR = ROOT / "results" / "source_data"
 sys.path.insert(0, str(ROOT / "src" / "figures"))
 import transitivity_workflow as w
 
@@ -31,7 +34,12 @@ FISH_PKL = ROOT / "data" / "processed" / "fish" / "human_bintu" / "human_bintu_2
 FISH_METRICS = ROOT / "data" / "processed" / "preprocessing_notebooks" / "outputs" / "06_Human_Bintu_FISH_Preprocessing" / "per_trace_metrics.csv.gz"
 NOISE_LEVELS = [0, 25, 50, 100, 200, 250]
 FISH_CELL_LEVELS = [20, 50, 100, 200, 500, 1000, 2000]
-NAGANO_CELL_LEVELS = [20, 50, 100, 200, 500, 1000, 1992]
+NAGANO_G1_N = 404
+NAGANO_G1_CACHE = CACHE / "nagano_g1_cells.csv"
+NAGANO_HIC = CACHE / "hic_all_regions_per_cell.csv.gz"
+NAGANO_FISH = CACHE / "hafner_wt_trace_metrics.csv.gz"
+NAGANO_CELL_LEVELS = [20, 50, 100, 200, 400]
+NAGANO_SWEEP_LEVELS = [*NAGANO_CELL_LEVELS, NAGANO_G1_N]
 LEE_CONTACT_LEVELS = [1000, 2500, 5000, 7500, 10000, 12000]
 SPARSITY_LEVELS = [0, 20, 40, 60, 80]
 TRUE_RADIUS = 300.0
@@ -43,10 +51,18 @@ ROW_ORDER = ["fish_noise", "fish_cells", "nagano_cells", "lee_contacts", "fish_s
 ROW_LABEL = {
     "fish_noise": "FISH localization noise",
     "fish_cells": "FISH cell number",
-    "nagano_cells": "Nagano scHi-C cell number",
+    "nagano_cells": "Nagano G1 scHi-C cell number",
     "lee_contacts": "Lee 2023 mESC contact depth",
     "fish_sparsity": "FISH artificial sparsity",
 }
+
+
+def load_nagano_g1_cells() -> set[str]:
+    """Load the verified 404-cell G1 cohort derived from the GEO QC table."""
+    frame = pd.read_csv(NAGANO_G1_CACHE)
+    assert len(frame) == NAGANO_G1_N and frame.cell_id.nunique() == NAGANO_G1_N
+    assert frame.group.eq("G1").all() and frame.passed_qc.eq(1).all()
+    return set(frame.cell_id.astype(str).str.replace(".", "_", regex=False))
 
 
 def stable_seed(label: str) -> int:
@@ -311,43 +327,63 @@ def run_fish_sparsity(data: dict, complete_idx: np.ndarray, hic: np.ndarray,
 
 
 def mouse_fish_counts(region: str) -> np.ndarray:
-    curves = pd.read_csv(ROOT / "data" / "processed" / "mouse" / "pooled_recovery_curves.csv")
-    subset = curves[(curves.region.eq(region)) & curves.protocol.eq("Nagano scHi-C") &
-                    curves.min_count.eq(1)].sort_values("radius_nm")
-    assert np.array_equal(subset.radius_nm.to_numpy(), RADII)
-    return subset[COUNTS].to_numpy(dtype=np.int64)
+    """Pool the same Hafner WT traces used by the matched-recovery estimates."""
+    metrics = pd.read_csv(NAGANO_FISH)
+    subset = metrics[metrics.dataset.eq("Hafner WT 30 kb") &
+                     metrics.region_key.eq(f"Hafner30_{region}")].copy()
+    assert not subset.empty
+    subset["connected_triples"] = subset.closed_triples + subset.open_triples
+    pooled = subset.groupby("radius_nm")[["edges", "eligible_pairs", "closed_triples",
+                                          "connected_triples"]].sum().reindex(RADII)
+    assert np.array_equal(pooled.index.to_numpy(dtype=float), RADII)
+    assert pooled.notna().all().all()
+    return pooled.to_numpy(dtype=np.int64)
 
 
 def run_nagano_cells(n_replicates: int) -> tuple[pd.DataFrame, list[dict]]:
-    metrics = pd.read_csv(ROOT / "data" / "processed" / "mouse" / "hic_region_graph_metrics.csv")
+    """Sample only the 404 verified G1 cells from matched-recovery graph counts."""
+    metrics = pd.read_csv(NAGANO_HIC)
     rows, baselines = [], []
-    expected = pd.read_csv(ROOT / "data" / "processed" / "mouse" / "rc_q_estimates.csv")
+    expected = pd.read_csv(HERE / "rc_q_estimates_cell_cycle.csv")
+    g1_cells = load_nagano_g1_cells()
+    hic_columns = ["edges", "possible_pairs", "closed_triples", "connected_triples"]
     for region in ["chr3", "chr6"]:
-        subset = metrics[(metrics.region.eq(region)) & metrics.protocol.eq("Nagano scHi-C") &
-                         metrics.min_count.eq(1) & metrics.min_sep.eq(1)].sort_values("cell")
-        assert len(subset) == 1992
+        subset = metrics[metrics.dataset.eq("Nagano_scHi-C") &
+                         metrics.region_key.eq(f"Hafner30_{region}") &
+                         metrics.resolution.eq("30 kb") & metrics.contact_class.eq("all") &
+                         metrics.min_count.eq(1) & metrics.min_sep.eq(1)].copy()
+        subset["cell"] = subset.cell.astype(str).str.replace(".", "_", regex=False)
+        assert len(subset) == 1992 and subset.cell.nunique() == 1992
+        subset = subset[subset.cell.isin(g1_cells)].sort_values("cell").reset_index(drop=True)
+        assert len(subset) == NAGANO_G1_N and subset.cell.nunique() == NAGANO_G1_N
+        assert set(subset.cell) == g1_cells
         cells = subset.cell.to_numpy()
-        tensor = subset[COUNTS].to_numpy(dtype=np.int64)
+        tensor = subset[hic_columns].to_numpy(dtype=np.int64)
         fish = mouse_fish_counts(region)
-        for n in NAGANO_CELL_LEVELS:
-            for rep in range(1 if n == len(subset) else n_replicates):
-                seed = stable_seed(f"nagano|{region}|{n}|{rep}")
-                if n == len(subset):
-                    selected = np.arange(n)
+        for n in NAGANO_SWEEP_LEVELS:
+            for rep in range(1 if n == NAGANO_G1_N else n_replicates):
+                seed = stable_seed(f"nagano|{region}|G1|{n}|{rep}")
+                if n == NAGANO_G1_N:
+                    selected = np.arange(NAGANO_G1_N)
                 else:
-                    selected = np.random.default_rng(seed).choice(len(subset), size=n, replace=False)
+                    selected = np.random.default_rng(seed).choice(
+                        NAGANO_G1_N, size=n, replace=False)
                 rows.append(replicate_row("nagano_cells", region, n, rep, seed,
                                           fish, tensor[selected].sum(axis=0), n_cells=n,
+                                          cell_cycle="G1",
                                           cell_ids=";".join(cells[selected]) if n <= 50 else ""))
         baseline = recover(fish, tensor.sum(axis=0))
-        target = expected[(expected.region.eq(region)) & expected.protocol.eq("Nagano scHi-C") &
-                          expected.min_count.eq(1)].iloc[0]
+        target = expected[(expected.region_label.eq(region)) & expected.hic_protocol.eq("Nagano_scHi-C") &
+                          expected.cell_cycle.eq("G1") & expected.contact_class.eq("all") &
+                          expected.min_count.eq(1) & expected.min_sep.eq(1)].iloc[0]
+        assert target.n_hic_cells == NAGANO_G1_N
         assert baseline["status"] == "unique_valid"
         assert np.isclose(baseline["rc_nm"], target.rc_nm, rtol=1e-12, atol=1e-10)
         assert np.isclose(baseline["q"], target.q, rtol=1e-12, atol=1e-12)
-        baselines.append({"row_id": "nagano_cells", "region": region,
-                          "reference_description": "all 1,992 QC-passing Nagano cells", **baseline})
-        print(f"Nagano cells {region} complete", flush=True)
+        baselines.append({"row_id": "nagano_cells", "region": region, "cell_cycle": "G1",
+                          "reference_description": f"all {NAGANO_G1_N} QC-passing Nagano G1 cells",
+                          **baseline})
+        print(f"Nagano G1 cells {region} complete ({NAGANO_G1_N} cells)", flush=True)
     return pd.DataFrame(rows), baselines
 
 
@@ -457,8 +493,21 @@ def summarize(replicates: pd.DataFrame, baselines: pd.DataFrame) -> pd.DataFrame
     return summary.sort_values(["row_id", "region", "x"]).reset_index(drop=True)
 
 
+def assert_full_g1_references(summary: pd.DataFrame) -> None:
+    """Require one exact unit-ratio endpoint per region at all 404 G1 cells."""
+    for region in ["chr3", "chr6"]:
+        point = summary[summary.row_id.eq("nagano_cells") & summary.region.eq(region) &
+                        summary.x.eq(NAGANO_G1_N)]
+        assert len(point) == 1
+        row = point.iloc[0]
+        assert row.n_replicates == row.n_unique_valid == 1
+        assert row.rc_ratio == row.q_ratio == 1
+        assert row.rc_ratio_sd == row.q_ratio_sd == 0
+        assert row.reference_description == "all 404 QC-passing Nagano G1 cells"
+
+
 def setup_plotting():
-    """Compatibility wrapper for the shared main-figure style."""
+    """Compatibility wrapper for the shared supplementary-figure style."""
     from plot_style import setup_plotting as apply_style
     return apply_style()
 
@@ -472,14 +521,14 @@ def plot_main(summary: pd.DataFrame, stem: str) -> None:
               "fish_sparsity": PALETTE["dip"]}
     linestyles = {"chr3": "-", "chr6": "--", "chr21:34.6-37.1Mb": "-"}
     short_titles = {"fish_noise": "Localization noise", "fish_cells": "FISH cell number",
-                    "nagano_cells": "scHi-C cell number", "lee_contacts": "Hi-C contact depth",
-                    "fish_sparsity": "FISH sparsity"}
+                    "nagano_cells": f"Nagano G1 cells ({NAGANO_G1_N} total)",
+                    "lee_contacts": "Hi-C contact depth", "fish_sparsity": "FISH sparsity"}
     xlabels = {"fish_noise": "Mean 3-D localization error (nm)",
                "fish_cells": "Number of FISH cells",
-               "nagano_cells": "Number of scHi-C cells",
+               "nagano_cells": "Number of G1 scHi-C cells",
                "lee_contacts": "Valid pairs retained",
                "fish_sparsity": "Missing FISH loci (%)"}
-    fig, axes = plt.subplots(5, 2, figsize=(7.1, 10.35))
+    fig, axes = plt.subplots(5, 2, figsize=(7.4, 12.0))
     for row_number, row_id in enumerate(ROW_ORDER):
         for column, parameter in enumerate(["rc", "q"]):
             ax = axes[row_number, column]
@@ -501,12 +550,17 @@ def plot_main(summary: pd.DataFrame, stem: str) -> None:
             metric = r"$r_c$" if column == 0 else r"$p_c$"
             panel_title(ax, chr(97 + 2 * row_number + column),
                         f"{short_titles[row_id]}: {metric}")
-            if row_id in ["fish_cells", "nagano_cells"]:
+            if row_id == "nagano_cells":
                 ax.set_xscale("log", base=2)
-                ticks = [20, 50, 100, 200, 500, 1000, 1992 if row_id == "nagano_cells" else 2000]
-                labels = ["20", "50", "100", "200", "500", "1k",
-                          "1,992" if row_id == "nagano_cells" else "2k"]
-                ax.set_xticks(ticks, labels=labels)
+                labels = ["400 / 404" if n == 400 else "" if n == NAGANO_G1_N else str(n)
+                          for n in NAGANO_SWEEP_LEVELS]
+                ax.set_xticks(NAGANO_SWEEP_LEVELS, labels=labels)
+                ax.xaxis.set_minor_locator(plt.NullLocator())
+                ax.set_xlim(17, 470)
+            elif row_id == "fish_cells":
+                ax.set_xscale("log", base=2)
+                ax.set_xticks([20, 50, 100, 200, 500, 1000, 2000],
+                              labels=["20", "50", "100", "200", "500", "1k", "2k"])
                 ax.xaxis.set_minor_locator(plt.NullLocator())
                 ax.set_xlim(17, 2250)
             elif row_id == "fish_noise":
@@ -537,21 +591,24 @@ def plot_main(summary: pd.DataFrame, stem: str) -> None:
     ]
     fig.legend(handles=region_handles, loc="upper center", ncol=2, frameon=False,
                bbox_to_anchor=(0.5, 0.995), handlelength=1.8, columnspacing=1.6)
-    fig.subplots_adjust(left=0.095, right=0.985, top=0.935, bottom=0.06, hspace=0.58, wspace=0.28)
+    # Leave room for two-line titles and preceding x labels in every row.
+    fig.subplots_adjust(left=0.095, right=0.985, top=0.935, bottom=0.06, hspace=1.2, wspace=0.30)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     for suffix in ["png", "pdf", "svg"]:
-        fig.savefig(HERE / f"{stem}.{suffix}", dpi=600 if suffix == "png" else None)
-    fig.savefig(CACHE / f"{stem}_preview.png", dpi=180)
+        fig.savefig(OUTPUT_DIR / f"{stem}.{suffix}", dpi=600 if suffix == "png" else None)
+    fig.savefig(OUTPUT_DIR / f"{stem}_preview.png", dpi=180)
     plt.close(fig)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--n-replicates", type=int, default=100)
-    parser.add_argument("--stem", default="main_sensitivity_rc_q")
+    parser.add_argument("--stem", default="figS_sensitivity")
     parser.add_argument("--plot-only", action="store_true")
     args = parser.parse_args()
     started = time.time()
     CACHE.mkdir(parents=True, exist_ok=True)
+    SOURCE_DIR.mkdir(parents=True, exist_ok=True)
     if args.plot_only:
         summary = pd.read_csv(HERE / f"{args.stem}_summary.csv")
         plot_main(summary, args.stem)
@@ -583,7 +640,7 @@ def main() -> None:
     baselines.extend(baseline)
     replicates = pd.concat(all_replicates, ignore_index=True, sort=False)
     replicates.to_csv(HERE / f"{args.stem}_replicates.csv.gz", index=False)
-    baseline_frame = pd.DataFrame(baselines)
+    replicates.to_csv(SOURCE_DIR / f"{args.stem}_replicates.csv.gz", index=False)
     # Deterministic unperturbed points are also their own row references.
     for row_id, x in [("fish_noise", 0), ("fish_sparsity", 0)]:
         point = replicates[(replicates.row_id.eq(row_id)) & replicates.x.eq(x)].iloc[0]
@@ -594,18 +651,32 @@ def main() -> None:
                           "n_valid_intersections": point.n_valid_intersections})
     baseline_frame = pd.DataFrame(baselines)
     baseline_frame.to_csv(HERE / f"{args.stem}_baselines.csv", index=False)
+    baseline_frame.to_csv(SOURCE_DIR / f"{args.stem}_baselines.csv", index=False)
     summary = summarize(replicates, baseline_frame)
     summary.to_csv(HERE / f"{args.stem}_summary.csv", index=False, float_format="%.15g")
+    summary.to_csv(SOURCE_DIR / f"{args.stem}_summary.csv", index=False, float_format="%.15g")
     assert np.isfinite(summary[["rc_ratio", "q_ratio", "rc_ratio_sd", "q_ratio_sd"]]).all().all()
     assert summary.groupby("row_id").ngroups == 5
+    assert_full_g1_references(summary)
     plot_main(summary, args.stem)
     metadata = {
-        "status": "complete", "seed": SEED, "n_replicates_per_stochastic_setting": nrep,
+        "status": "complete", "figure_role": "supplementary", "figure_stem": args.stem,
+        "seed": SEED, "n_replicates_per_stochastic_setting": nrep,
         "radii_nm": RADII.tolist(), "min_count": 1, "min_sep": 1,
         "fish_design": fish_design,
         "noise_convention": "independent XYZ Gaussian; per-axis sigma = target mean 3-D displacement / 1.6",
         "fish_cell_sampling": "whole cells without replacement from the 11,571-cell held-out cohort excluding all synthetic-reference cells; detected-count stratified; native NaN masks unchanged; mean sparsity matched to that cohort within 0.0005",
-        "nagano_sampling": "independent whole-cell subsets without replacement; full cohort deterministic",
+        "nagano_cell_cycle": "G1", "nagano_n_cells": NAGANO_G1_N,
+        "nagano_cell_levels": NAGANO_SWEEP_LEVELS,
+        "nagano_stochastic_cell_levels": NAGANO_CELL_LEVELS,
+        "nagano_g1_source": "GSE94489_2i_diploids_features_table.txt.gz; group=G1 and passed_qc=1; packaged verified cell-ID cache",
+        "nagano_analysis": "matched-recovery per-cell graph counts with the pooled Hafner WT 30 kb FISH reference",
+        "nagano_input_files": [
+            "src/figures/cache/nagano_g1_cells.csv",
+            "src/figures/cache/hic_all_regions_per_cell.csv.gz",
+            "src/figures/cache/hafner_wt_trace_metrics.csv.gz",
+        ],
+        "nagano_sampling": "independent whole-G1-cell subsets without replacement from exactly 404 QC-passing cells; stochastic levels 20/50/100/200/400; full 404-cell cohort deterministic",
         "lee_sampling": "global multivariate-hypergeometric sampling of cell-labelled matched-region off-diagonal valid-pair counts (MIN_SEP=1) before MC1 thresholding; all 94 ESC cells retained",
         "artificial_sparsity": "fixed cohort of 60 initially complete cells sampled from 595; nested uniform masks without replacement; exact rounded locus count per cell",
         "uncertainty": "sample SD among replicates with a unique valid q2/q3 intersection, conditional on fixed reference graphs; FISH noise/sparsity SDs are additionally conditional on fixed 60-cell cohorts; deterministic references have SD=0",
@@ -614,8 +685,11 @@ def main() -> None:
         "q_interpretation": "operational contact recovery, not biochemical ligation probability",
         "runtime_seconds": time.time() - started,
         "minimum_unique_valid_fraction": float(summary.unique_valid_fraction.min()),
+        "summary_rows": len(summary), "replicate_rows": len(replicates),
     }
-    (HERE / f"{args.stem}_manifest.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+    text = json.dumps(metadata, indent=2) + "\n"
+    (HERE / f"{args.stem}_manifest.json").write_text(text, encoding="utf-8")
+    (SOURCE_DIR / f"{args.stem}_manifest.json").write_text(text, encoding="utf-8")
     print(json.dumps({"status": metadata["status"], "runtime_seconds": metadata["runtime_seconds"],
                       "minimum_unique_valid_fraction": metadata["minimum_unique_valid_fraction"],
                       "summary_rows": len(summary)}, indent=2), flush=True)
