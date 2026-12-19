@@ -1,4 +1,4 @@
-# Pair-triples: Effective contact recovery and contact radius radius estimation from single-cell FISH and single-cell Hi-C
+# Pair-triples: Effective contact recovery and contact radius radius estimation from multiplex FISH and single-cell Hi-C
 
 This repository compares graph-theoretic contact statistics from single-cell multiplexed
 DNA-FISH and single-cell Hi-C. Their agreement estimates a physical interaction radius
