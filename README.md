@@ -1,13 +1,9 @@
 # Pair-triples: Effective contact recovery and contact radius radius estimation from multiplex FISH and single-cell Hi-C
 
-This repository compares graph-theoretic contact statistics from single-cell multiplexed
-DNA-FISH and single-cell Hi-C. Their agreement estimates a physical interaction radius
+This repository accompanies the preprint by Chervinskaya et al. 2026, providing code that comparescompares graph-theoretic contact statistics from single-cell multiplexed DNA-FISH and single-cell Hi-C. Their agreement estimates a physical interaction radius
 `r_c` and operational contact recovery `p_c` in Drosophila and mouse embryonic stem cells.
 
-This repository contains analysis code and figure notebooks for comparing graph-theoretic
-contact statistics from single-cell multiplexed DNA-FISH and single-cell Hi-C. Their
-agreement is used to estimate a physical interaction radius `r_c` and operational contact
-recovery `p_c` in Drosophila and mouse embryonic stem cells.
+Chervinskaya, A., Mityukov, V., Ulianov, S. V., & Polovnikov, K. E. (2026). Closed, open, and missed: contact transitivity reveals chromatin geometry and recovery efficiency in single-cell Hi-C. *bioRxiv*. https://doi.org/10.64898/2026.12.11.773309
 
 ## Repository structure
 
